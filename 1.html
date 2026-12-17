@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1 — Keberagaman dan Kesetaraan Gender | E-book PKN AKMAL</title>
+<meta name="description" content="Pertemuan 1 E-book PKN: Keberagaman dan Kesetaraan Gender — landasan teoretis, yuridis, dalil Al-Qur'an & Hadits, bentuk ketidakadilan, dan praktik kesetaraan.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+  :root{--primary:#b71c1c;--primary-dark:#7f0000;--dark:#1f2430;--accent:#f6a821;--bg:#faf7f2;--card:#fff;--text:#333;--muted:#6b7280}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:var(--primary);text-decoration:none}
+  nav{position:sticky;top:0;z-index:100;background:var(--dark);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;flex-wrap:wrap;gap:10px}
+  nav .logo{font-weight:800}
+  nav .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#e5e7eb;font-size:.9rem;font-weight:600}
+  nav ul a:hover{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 5%}
+  header.hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:60px 5% 40px;text-align:center}
+  header.hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);padding:4px 16px;border-radius:20px;font-size:.8rem;letter-spacing:1px;margin-bottom:14px}
+  header.hero h1{font-size:2rem;margin-bottom:10px}
+  header.hero p{opacity:.92;max-width:680px;margin:0 auto}
+  .hero-btns{text-align:center;margin:26px 5% 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:50px;font-weight:700;font-size:.9rem;transition:.25s;border:none;cursor:pointer}
+  .btn-gold{background:var(--accent);color:var(--dark)}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.3)}
+  .btn-outline{border:2px solid var(--primary);color:var(--primary);background:#fff}
+  .btn-outline:hover{background:var(--primary);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{background:#000}
+  .btn-green{background:#16a34a;color:#fff}
+  .btn-green:hover{background:#15803d}
+  .btn-blue{background:#2563eb;color:#fff}
+  .btn-blue:hover{background:#1d4ed8}
+  .btn-gray{background:#64748b;color:#fff}
+  .btn-gray:hover{background:#475569}
+  section.bab{background:var(--card);border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.07);padding:40px;margin:30px auto;max-width:960px}
+  section.bab h2{color:var(--primary-dark);font-size:1.5rem;margin:26px 0 12px;border-left:6px solid var(--accent);padding-left:14px}
+  section.bab h2:first-child{margin-top:0}
+  section.bab h3{color:var(--primary);font-size:1.15rem;margin:22px 0 10px}
+  section.bab p{margin-bottom:14px;text-align:justify}
+  section.bab ul,section.bab ol{margin:0 0 14px 26px}
+  section.bab li{margin-bottom:7px}
+  .video-box{background:#0f172a;color:#fff;border-radius:14px;padding:28px;text-align:center;margin:26px 0}
+  .video-box .play{font-size:2.4rem}
+  .video-box p{color:#cbd5e1;font-size:.9rem;text-align:center}
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0;border-left:6px solid}
+  .box h4{margin-bottom:8px;font-size:1.05rem}
+  .box p{margin-bottom:8px;font-size:.95rem}
+  .konsep{background:#fdf3e7;border-color:var(--accent)}
+  .kasus{background:#eef6ff;border-color:#2563eb}
+  .refleksi{background:#f0fdf4;border-color:#16a34a}
+  .dalil{background:#fff8ec;border-color:#b71c1c}
+  .dalil .ar{font-size:1.45rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New','Amiri','Times New Roman',serif;line-height:2.2;margin:10px 0;color:var(--primary-dark)}
+  .tips{background:#f5f3ff;border-color:#7c3aed}
+  .peringatan{background:#fdecea;border-color:#dc2626}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.9rem;background:#fff}
+  th{background:var(--primary);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #eee;vertical-align:top}
+  tr:nth-child(even) td{background:#fafafa}
+  .foot-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:30px;padding-top:18px;border-top:2px dashed #e5e7eb;font-weight:700;font-size:.9rem}
+  /* ===== UJI FORMATIF ===== */
+  .uji{background:var(--dark);color:#fff;border-radius:18px;padding:40px;margin:40px auto;max-width:960px}
+  .uji h2{text-align:center;color:var(--accent);font-size:1.5rem;margin-bottom:6px}
+  .uji .uji-sub{text-align:center;color:#cbd5e1;font-size:.9rem;margin-bottom:24px}
+  .panel{background:#fff;color:var(--text);border-radius:12px;padding:22px;margin-bottom:18px}
+  .panel h3{color:var(--primary-dark);font-size:1.05rem;margin-bottom:12px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .field label{display:block;font-weight:700;font-size:.82rem;margin-bottom:4px;color:var(--dark)}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1.5px solid #d1d5db;border-radius:8px;font:inherit;font-size:.9rem}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--primary)}
+  .q{background:#fff;border:1.5px solid #e5e7eb;border-radius:10px;padding:16px 18px;margin-bottom:12px}
+  .q .qt{font-weight:700;margin-bottom:8px;font-size:.93rem}
+  .q label{display:block;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:.9rem}
+  .q label:hover{background:#fdf3e7}
+  .q input{margin-right:8px}
+  .q textarea{min-height:90px}
+  .warn{font-size:.8rem;color:#dc2626;font-weight:700;margin-bottom:10px}
+  #hasil{display:none;background:#fff;border-radius:12px;padding:24px;text-align:center;margin:18px 0}
+  #hasil .score{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  #hasil .detail{color:var(--muted);font-size:.9rem}
+  #kirimStatus{font-weight:700;margin-top:10px;min-height:22px}
+  .uji-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+  footer{text-align:center;padding:30px 5%;color:var(--muted);font-size:.88rem}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}section.bab,.uji{padding:24px 18px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">📘 E-BOOK <span>PKN</span></div>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+    <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <span class="tag">PERTEMUAN 1 • BAB 1 — KEBERAGAMAN</span>
+  <h1>Keberagaman dan Kesetaraan Gender</h1>
+  <p>Memahami perbedaan seks dan gender, landasan teoretis-yuridis, dalil Al-Qur'an dan Hadits, bentuk-bentuk ketidakadilan gender, serta praktik kesetaraan di keluarga, sekolah, dan masyarakat Indonesia.</p>
+</header>
+
+<div class="hero-btns">
+  <a class="btn btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+  <a class="btn btn-dark" href="2.html">Pertemuan 2 →</a>
+</div>
+
+<!-- ================= MATERI ================= -->
+<section class="bab" id="sub1">
+  <h2>Pendahuluan</h2>
+  <p>Indonesia adalah laboratorium keberagaman terbesar di dunia: lebih dari 1.300 suku bangsa, 700 bahasa daerah, enam agama yang diakui, dan — yang paling mendasar — dua gender yang menopang seluruh peradaban manusia. Namun, keberagaman gender kerap disalahpahami sebagai perbedaan <em>nilai</em>, padahal ia seharusnya menjadi kekayaan yang saling melengkapi.</p>
+  <p>Pertemuan pertama ini menjadi fondasi seluruh rangkaian pembelajaran PKN, karena cara kita memandang laki-laki dan perempuan menentukan cara kita memandang keadilan. Banyak konflik sosial berakar dari relasi gender yang timpang: perempuan dianggap tidak perlu sekolah tinggi, laki-laki dianggap tidak boleh menangis, pekerjaan rumah dianggap "tugas ibu", dan kepemimpinan dianggap "tugas ayah".</p>
+  <p>Secara konstitusional, Pasal 27 ayat (1) UUD NRI 1945 menegaskan bahwa <em>"segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan"</em> — tanpa menyebut gender sebagai pembeda. Sila kedua Pancasila, <em>Kemanusiaan yang Adil dan Beradab</em>, menuntut kita memperlakukan setiap manusia sesuai harkatnya sebagai manusia, bukan sesuai jenis kelaminnya.</p>
+  <p>Maka, pertanyaan besarnya: apakah perbedaan laki-laki dan perempuan itu takdir (kodrat) yang tak bisa diubah, atau konstruksi sosial yang bisa diluruskan? Bab ini menjawabnya dengan pisau analisis: <strong>seks vs gender</strong>.</p>
+
+  <div class="video-box">
+    <div class="play">▶️</div>
+    <h4>Video: Seks dan Gender — Apa Bedanya?</h4>
+    <p>Simak video ini untuk memahami perbedaan mendasar antara ciri biologis (seks) dan peran sosial (gender), serta mengapa keduanya tidak boleh dicampuradukkan.</p>
+    <p style="opacity:.6">Sumber: Youtube / Kanal Pendidikan</p>
+  </div>
+
+  <div class="box konsep">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Seks (Jenis Kelamin):</strong> Perbedaan biologis laki-laki dan perempuan yang bersifat kodrati, tetap, universal, dan tidak dapat dipertukarkan — seperti kromosom, hormon, dan alat reproduksi.</p>
+    <p><strong>Gender:</strong> Peran, fungsi, dan posisi laki-laki dan perempuan yang merupakan <em>konstruksi sosial-budaya</em>, bersifat tidak kodrati, dapat berubah, berbeda antar daerah dan zaman, serta dapat dipertukarkan.</p>
+    <p><strong>Kesetaraan Gender:</strong> Kesamaan <em>kesempatan dan akses</em> untuk hidup layak, memperoleh pendidikan, pekerjaan, dan partisipasi publik, serta memperoleh perlindungan hukum bagi laki-laki dan perempuan.</p>
+  </div>
+
+  <div class="box kasus">
+    <h4>📖 Studi Kasus 1: "Perempuan Tidak Perlu Tinggi Ilmunya"</h4>
+    <p>Di sebuah desa di NTT, seorang gadis bernama Sinta (13) berprestasi di sekolahnya. Namun ayahnya berencana menikahkannya agar "tidak membebani keluarga", dengan alasan "perempuan toh akhirnya ke dapur". Sinta berhenti sekolah, dan dua tahun kemudian ia menjadi ibu di usia 16 tahun dengan risiko kesehatan tinggi.</p>
+    <p><strong>Pembelajaran:</strong> Kasus ini menunjukkan <em>subordinasi</em> dan <em>stereotip</em> gender yang dibungkus "tradisi". Padahal, hak pendidikan adalah hak konstitusional setiap warga negara (Pasal 31 UUD 1945) tanpa memandang gender. Kesetaraan gender bukan ancaman bagi budaya, melainkan alat untuk memisahkan mana ajaran yang adil dan mana kebiasaan yang menzalimi.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik Indonesia</h4>
+    <p>Coba tengok ke belakang: siapa perempuan pertama yang berhasil memengaruhi hidupmu? Ibu, guru, atau tokoh seperti R.A. Kartini? Lalu, kapan terakhir kali kamu mendengar kalimat "cowok kok nangis?" atau "cewek jangan terlalu ambisius"? Kalimat-kalimat kecil itu adalah benih stereotip. Pertemuan ini mengajak kita mencabut benih itu, karena <strong>bangsa yang besar adalah bangsa yang memuliakan separuh penduduknya</strong>.</p>
+  </div>
+
+  <h2>1.1 Landasan Teoretis: Seks, Gender, dan Konstruksi Sosial</h2>
+
+  <h3>1.1.1 Perbedaan Seks dan Gender</h3>
+  <p>Kata <em>gender</em> berasal dari bahasa Latin <em>genus</em> yang berarti "jenis" atau "kategori". Dalam ilmu sosial, istilah ini dipopulerkan pada 1970-an untuk menyebut peran sosial yang dipelajari, bukan diwariskan secara biologis. Tabel berikut merangkum perbedaannya:</p>
+  <table>
+    <tr><th>Aspek</th><th>Seks (Jenis Kelamin)</th><th>Gender</th></tr>
+    <tr><td>Sifat</td><td>Kodrati (dari Tuhan), biologis</td><td>Konstruksi sosial-budaya, hasil kesepakatan masyarakat</td></tr>
+    <tr><td>Perubahan</td><td>Tetap, tidak berubah sepanjang zaman</td><td>Dinamis, berubah sesuai tempat dan waktu</td></tr>
+    <tr><td>Lokasi</td><td>Universal (berlaku di mana saja)</td><td>Lokal (berbeda antar daerah/negara)</td></tr>
+    <tr><td>Pertukaran</td><td>Tidak dapat dipertukarkan</td><td>Dapat dipertukarkan</td></tr>
+    <tr><td>Contoh</td><td>Menstruasi, hamil, menyusui, memproduksi sperma</td><td>Ibu memasak/ayah mencari nafkah; perempuan lembut/laki-laki tegas</td></tr>
+  </table>
+  <p><strong>Contoh konkret:</strong> Seorang ayah yang menggendong bayinya dan seorang ibu yang menjadi pilot maskapai adalah bukti bahwa peran mengasuh dan memimpin adalah <em>gender</em> (bisa dipertukarkan), sedangkan menyusui adalah <em>seks</em> (tidak bisa dipertukarkan). Inilah kunci seluruh analisis kesetaraan gender.</p>
+
+  <h3>1.1.2 Teori Konstruksi Sosial (Berger &amp; Luckmann, 1966)</h3>
+  <p>Peter Berger dan Thomas Luckmann dalam <em>The Social Construction of Reality</em> menjelaskan bahwa masyarakat menciptakan realitas melalui tiga tahap: <strong>eksternalisasi</strong> (manusia menciptakan gagasan), <strong>objektivasi</strong> (gagasan dianggap fakta alamiah), dan <strong>internalisasi</strong> (fakta itu dihayati individu). Stereotip gender bekerja persis seperti ini: kalimat "perempuan harus lembut" awalnya hanyalah kesepakatan (eksternalisasi), lalu dianggap kodrat Tuhan (objektivasi), dan akhirnya dihayati sejak kecil oleh anak-anak (internalisasi). Karena konstruksi, ia <em>bisa dibongkar dan dibangun ulang</em>.</p>
+
+  <h3>1.1.3 Teori Peran Sosial (Eagly, 1987) dan Skema Gender (Bem, 1981)</h3>
+  <p>Alice Eagly (<em>Sex Differences in Social Behavior</em>) membuktikan bahwa perbedaan perilaku laki-laki dan perempuan lebih disebabkan oleh <em>pembagian kerja</em> di masyarakat, bukan biologi. Anak perempuan yang tumbuh di masyarakat agraris belajar peran domestik, anak laki-laki belajar peran publik — dari sinilah muncul stereotip.</p>
+  <p>Sandra Bem (<em>Gender Schema Theory</em>) menambahkan: anak-anak membentuk "skema" mental tentang maskulinitas dan feminitas dari lingkungan, lalu menyaring semua informasi melalui skema itu. Anak laki-laki yang ingin ikut ekskul menari akan berhenti karena "skema"-nya menolak. Solusinya: memperkaya skema anak melalui pendidikan dan keteladanan.</p>
+
+  <h3>1.1.4 Perspektif Islam: Keadilan, Bukan Keseragaman</h3>
+  <p>Islam turun di tengah masyarakat Arab Jahiliyah yang mengubur bayi perempuan hidup-hidup. Al-Qur'an datang memuliakan perempuan secara revolusioner: mengakui hak kepemilikan, hak waris, hak memilih pasangan, dan hak belajar. Prinsipnya adalah <strong>keadilan (‘adalah)</strong> — menempatkan sesuatu pada tempatnya sesuai fitrah dan tanggung jawab masing-masing, bukan keseragaman mekanis dalam segala hal. Perbedaan fungsi (misalnya dalam waris dan kepemimpinan keluarga) diiringi perbedaan beban tanggung jawab (nafkah, mahar, perlindungan) — sebuah proporsionalitas, bukan superioritas.</p>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 1 — QS. An-Nisa (4): 1 — Satu Asal Kejadian</h4>
+    <p class="ar">يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِّن نَّفْسٍ وَّاحِدَةٍ وَّخَلَقَ مِنْهَا زَوْجَهَا</p>
+    <p>"Wahai manusia! Bertakwalah kepada Tuhanmu yang telah <strong>menciptakan kamu dari diri yang satu (Adam)</strong>, dan (Allah) menciptakan pasangannya (Hawa) dari (diri)nya..."</p>
+    <p><strong>Implikasi:</strong> Laki-laki dan perempuan berasal dari <em>nafs wahidah</em> — satu jiwa, satu derajat asal. Tidak ada "bahan baku" yang lebih mulia.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 2 — QS. Al-Hujurat (49): 13 — Ukurannya Takwa</h4>
+    <p class="ar">يَا أَيُّهَا النَّاسُ اِنَّا خَلَقْنٰكُمْ مِّنْ ذَكَرٍ وَّاُنْثٰى وَجَعَلْنٰكُمْ شُعُوْبًا وَّقَبَاۤىِٕلَ لِتَعَارَفُوْا ۚ اِنَّ اَكْرَمَكُمْ عِنْدَ اللّٰهِ اَتْقٰكُمْ</p>
+    <p>"Wahai manusia, sungguh Kami telah menciptakan kamu dari seorang laki-laki dan perempuan, menjadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal. Sesungguhnya <strong>yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa</strong>..."</p>
+    <p><strong>Implikasi:</strong> Kemuliaan diukur dari takwa dan kontribusi, bukan gender, ras, atau suku. Ayat ini juga menjadi dasar keberagaman (pertemuan 2–5) sekaligus kesetaraan.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 3 — QS. An-Nahl (16): 97 &amp; At-Taubah (9): 71 — Pahala dan Peran yang Setara</h4>
+    <p class="ar">مَنْ عَمِلَ صَالِحًا مِّنْ ذَكَرٍ اَوْ اُنْثٰى وَهُوَ مُؤْمِنٌ فَاُولٰۤىِٕكَ يَدْخُلُوْنَ الْجَنَّةَ</p>
+    <p>"Barang siapa mengerjakan kebajikan, <strong>baik laki-laki maupun perempuan</strong> dalam keadaan beriman, mereka akan masuk surga..." (QS An-Nahl: 97)</p>
+    <p class="ar">وَالْمُؤْمِنُوْنَ وَالْمُؤْمِنٰتُ بَعْضُهُمْ اَوْلِيَاۤءُ بَعْضٍ</p>
+    <p>"Dan orang-orang yang beriman, laki-laki dan perempuan, <strong>sebagian mereka menjadi penolong (wali/loyal) bagi sebagian yang lain</strong>. Mereka menyuruh (berbuat) yang makruf dan mencegah dari yang mungkar..." (QS At-Taubah: 71)</p>
+    <p><strong>Implikasi:</strong> Dalam amal, pahala, amar makruf nahi mungkar, bahkan tanggung jawab sosial — laki-laki dan perempuan adalah <em>mitra setara</em> (awliya’), bukan atasan dan bawahan.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4🕌 Dalil 4 — Hadits: Perempuan adalah Saudara Kandung Laki-laki</h4>
+    <p class="ar">إِنَّمَا النِّسَاءُ شَقَائِقُ الرِّجَالِ</p>
+    <p>"Sesungguhnya <strong>perempuan itu adalah saudara kandung (syaqā’iq) laki-laki</strong>." (HR. Abu Dawud no. 236, Tirmidzi no. 113 — shahih)</p>
+    <p>Juga: "Tuntutlah ilmu adalah wajib atas setiap Muslim." (HR. Ibnu Majah — mencakup laki-laki &amp; perempuan) dan "Sebaik-baik kalian adalah yang paling baik terhadap istrinya." (HR. Tirmidzi).</p>
+    <p><strong>Implikasi:</strong> Kata <em>syaqā’iq</em> (jamak dari <em>syaqīqah</em>, "separuh/setara") menegaskan kesamaan asal, hak, dan kewajiban — kecuali yang dikecualikan dalil khusus.</p>
+  </div>
+
+  <h2>1.2 Dimensi Kesetaraan Gender dalam Kehidupan Bernegara</h2>
+  <p>Kesetaraan gender bukan konsep tunggal, melainkan mencakup lima dimensi yang saling terkait:</p>
+  <table>
+    <tr><th>Dimensi</th><th>Wujud Ketimpangan</th><th>Wujud Kesetaraan</th></tr>
+    <tr><td>Hukum &amp; Konstitusi</td><td>Aturan daerah yang membatasi gerak perempuan; KDRT dianggap "ranah pribadi"</td><td>Pasal 27, 28D, 28I UUD 1945; UU No. 7/1984 (CEDAW); UU No. 23/2004 (PKDRT); UU No. 12/2022 (TPKS)</td></tr>
+    <tr><td>Pendidikan</td><td>Anak perempuan putus sekolah karena perkawinan dini</td><td>Program wajib belajar 12 tahun; beasiswa; R.A. Kartini sebagai inspirasi</td></tr>
+    <tr><td>Ekonomi</td><td>Kesenjangan upah; perempuan sulit akses kredit karena tidak punya agunan atas nama sendiri</td><td>UMKM perempuan; kesetaraan upah; akses permodalan inklusif</td></tr>
+    <tr><td>Sosial-Budaya</td><td>Perempuan dilarang bicara di musyawarah adat; laki-laki dilarang menangis</td><td>Musyawarah partisipatif; pola asuh yang bebas stereotip</td></tr>
+    <tr><td>Politik &amp; Publik</td><td>Perempuan dianggap "tidak layak memimpin"</td><td>Afirmasi 30% keterwakilan (UU Pemilu); presiden, menteri, rektor, kepala desa perempuan</td></tr>
+  </table>
+  <p>Pemerintah Indonesia juga mengamanatkan <strong>Pengarusutamaan Gender (PUG)</strong> melalui Inpres No. 9 Tahun 2000: setiap kebijakan pembangunan wajib ditanya, "apakah dampaknya berbeda bagi laki-laki dan perempuan?" — agar tidak ada warga negara yang tertinggal hanya karena gendernya.</p>
+
+  <div class="box kasus">
+    <h4>📖 Studi Kasus 2: "Cowok Kok Jadi Perawat?"</h4>
+    <p>Andi, siswa SMA di Makassar, bercita-cita menjadi perawat karena ingin merawat ibunya yang sakit. Ketika ia menyampaikan niat itu, teman-temannya mengejek, "Perawat itu kerjaan cewek, lelakinya jadi dokter saja." Andi hampir membatalkan mimpinya.</p>
+    <p><strong>Pembelajaran:</strong> Ini contoh <em>stereotip gender</em> yang menyerang laki-laki — bukti bahwa ketidakadilan gender menelan korban dari kedua sisi. Faktanya, banyak perawat dan bidan laki-laki sukses, termasuk dalam spesialisasi kegawatdaruratan. Cita-cita adalah hak individu, bukan hak "gender".</p>
+  </div>
+
+  <h2>1.3 Bentuk-Bentuk Ketidakadilan Gender</h2>
+  <p>Mansour Fakih (2001) mengidentifikasi lima bentuk ketidakadilan gender yang paling sering terjadi di masyarakat:</p>
+  <table>
+    <tr><th>Bentuk</th><th>Pengertian</th><th>Contoh Konkret</th></tr>
+    <tr><td>1. Marginalisasi</td><td>Pemiskinan/penyingkiran ekonomi akibat constructions gender</td><td>Perempuan buruh pabrik hanya digaji sebagai "tenaga tambahan"; tanah waris hanya atas nama laki-laki</td></tr>
+    <tr><td>2. Subordinasi</td><td>Penomoran-duaan terhadap satu gender</td><td>Suara perempuan tidak dihitung dalam musyawarah adat; jabatan "direktur" dianggap wajar hanya untuk laki-laki</td></tr>
+    <tr><td>3. Stereotip</td><td>Pelabelan umum yang merugikan</td><td>"Perempuan = emosional", "laki-laki = kasar/tidak teliti"; anak laki-laki dipaksa berani</td></tr>
+    <tr><td>4. Kekerasan</td><td>Tindakan yang melukai fisik/psikis/ seksual berbasis gender</td><td>KDRT, perundungan, pelecehan di sekolah, perkawinan anak</td></tr>
+    <tr><td>5. Beban Ganda</td><td>Tuntutan pekerjaan domestik + publik sekaligus</td><td>Ibu bekerja full-time lalu masih harus memasak, mencuci, dan mendampingi PR anak sendirian</td></tr>
+  </table>
+  <p><strong>Data pendukung:</strong> Catatan Tahunan (CATAHU) Komnas Perempuan menunjukkan puluhan ribu laporan kekerasan terhadap perempuan setiap tahun, dan UNICEF mencatat sekitar 1 dari 4 perempuan muda Indonesia menikah sebelum usia 18 tahun. Angka-angka ini bukan sekadar statistik — di baliknya ada mimpi-mimpi yang dipangkas.</p>
+
+  <div class="box peringatan">
+    <h4>⚠️ Miskonsepsi yang Sering Terjadi</h4>
+    <ul>
+      <li><strong>"Kesetaraan gender = menyaingi fitrah?"</strong> — Salah. Kesetaraan adalah kesetaraan <em>hak, akses, dan penghormatan</em>, bukan penyeragaman peran biologis.</li>
+      <li><strong>"Gender adalah ancaman agama."</strong> — Salah. Analisis gender justru membantu memisahkan ajaran agama yang murni dari budaya patriarki yang menempel.</li>
+      <li><strong>"Kesetaraan gender hanya urusan perempuan."</strong> — Salah. Laki-laki pun dirugikan stereotip (dilarang menangis, wajib selalu jadi penanggung jawab finansial, enggan memeriksakan kesehatan).</li>
+      <li><strong>"Di rumah tangga, kesetaraan berarti semua dibagi 50:50 kaku."</strong> — Tidak. Ia berarti <em>musyawarah, keadilan, dan saling meringankan</em> sesuai kondisi masing-masing keluarga.</li>
+    </ul>
+  </div>
+
+  <h2>1.4 Kesetaraan vs Keadilan Gender</h2>
+  <p>Perhatikan perbedaan penting berikut agar tidak keliru memahami istilah:</p>
+  <table>
+    <tr><th>Aspek</th><th>Kesetaraan (Equality)</th><th>Keadilan (Equity)</th></tr>
+    <tr><td>Fokus</td><td>Memberi porsi/sama untuk semua</td><td>Memberi sesuai kebutuhan agar hasilnya adil</td></tr>
+    <tr><td>Contoh di sekolah</td><td>Putra-putri sama-sama boleh jadi ketua OSIS</td><td>Siswa putri yang menjadi korban perundungan diberi pendampingan khusus</td></tr>
+    <tr><td>Contoh di masyarakat</td><td>Akses kredit usaha terbuka bagi semua</td><td>Program pelatihan bagi ibu rumah tangga yang lama tidak bekerja</td></tr>
+    <tr><td>Risiko jika tanpa keadilan</td><td>Yang sudah tertinggal makin tertinggal</td><td>—</td></tr>
+  </table>
+  <p>Dalam istilah fikih, keadilan inilah yang disebut <em>waḍ‘u asy-syai’i fī maudhi‘ih</em> — meletakkan sesuatu pada tempatnya. Islam melarang <em>tafriq</em> (diskriminasi tanpa dasar) sekaligus melarang menyamakan yang memang berbeda fungsi.</p>
+
+  <h2>1.5 Praktik Nyata: Menjadi Warga Negara yang Setara</h2>
+  <p>Nilai kesetaraan harus turun menjadi tindakan. Berikut peta jalan praktis:</p>
+  <h3>Di Keluarga</h3>
+  <ul>
+    <li>Membagi pekerjaan rumah (menyapu, mencuci piring, memasak) tanpa memandang gender anak.</li>
+    <li>Ayah ikut mengantar anak sekolah dan mendampingi PR — bukti bahwa mengasuh adalah peran, bukan "bantuan".</li>
+    <li>Musyawarah keluarga: pendapat anak perempuan dihitung sama dengan anak laki-laki.</li>
+  </ul>
+  <h3>Di Sekolah</h3>
+  <ul>
+    <li>Ketua kelas, OSIS, dan kapten tim olahraga dipilih berdasarkan kompetensi, bukan gender.</li>
+    <li>Ekskul terbuka: putri boleh ikut robotik/paskibra, putra boleh ikut PMR/tari.</li>
+    <li>Zero tolerance terhadap candaan seksis dan perundungan berbasis gender; berani melapor ke guru BK.</li>
+  </ul>
+  <h3>Di Masyarakat &amp; Digital</h3>
+  <ul>
+    <li>Tidak meneruskan/mengunggah konten yang merendahkan perempuan atau laki-laki.</li>
+    <li>Mendukung kebijakan PUG dan mengawasi implementasinya.</li>
+    <li>Meneladani tokoh: R.A. Kartini (pendidikan), Cut Nyak Dien (perjuangan), Megawati Soekarnoputri (presiden perempuan pertama), Susi Pudjiastuti (menteri), serta Nabi Muhammad SAW yang memuliakan istri, putri, dan para sahabat perempuan seperti Khadijah (pengusaha) dan Aisyah (perawi ilmu).</li>
+  </ul>
+
+  <div class="box tips">
+    <h4>💡 Tips Praktis untuk Peserta Didik</h4>
+    <ul>
+      <li>Latih <em>gender lens</em>: setiap mendengar aturan/candaan, tanyakan "apakah ini berlaku adil untuk putra dan putri?"</li>
+      <li>Ganti bahasa stereotip: "nak" untuk semua anak, bukan hanya laki-laki; "perempuan tangguh", bukan "cewek cabe-cabean".</li>
+      <li>Jadilah <em>byystander</em> yang berani: tegur dengan sopan ketika melihat teman direndahkan karena gendernya.</li>
+      <li>Simpan bukti &amp; laporkan kekerasan berbasis gender ke guru, orang tua, atau hotline Sahabat Perempuan dan Anak (129).</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>Keberagaman gender adalah fitrah, tetapi ketimpangan gender adalah konstruksi manusia yang bisa dibongkar. Kuncinya: bedakan <strong>seks</strong> (kodrat biologis) dari <strong>gender</strong> (peran sosial). Teori Berger &amp; Luckmann, Eagly, dan Bem menjelaskan bagaimana stereotip dibentuk; UUD 1945, UU HAM, CEDAW, dan PUG menjaganya secara hukum; sementara Al-Qur'an (QS An-Nisa: 1, Al-Hujurat: 13, An-Nahl: 97, At-Taubah: 71) dan Hadits "perempuan saudara kandung laki-laki" meneguhkannya secara teologis.</p>
+  <p>Sebagai warga negara, kesetaraan gender bukan slogan — ia adalah cara kita membagikan pekerjaan rumah, memilih ketua kelas, memperlakukan teman, dan memandang mimpi setiap anak bangsa. Pembelajaran yang bermakna dimulai dari kesadaran ini.</p>
+
+  <h2>📚 Daftar Pustaka</h2>
+  <ul>
+    <li>Al-Qur'anul Karim: QS. An-Nisa (4): 1; QS. An-Nahl (16): 97; QS. At-Taubah (9): 71; QS. Al-Hujurat (49): 13.</li>
+    <li>Abu Dawud, Sulaiman bin al-Asy'ats. <em>Sunan Abi Dawud</em>, hadis no. 236; at-Tirmidzi, <em>Sunan at-Tirmidzi</em>, no. 113.</li>
+    <li>Bem, S. L. (1981). <em>Bem Sex-Role Inventory: Testing the Concept of Androgyny</em>. California Magazine.</li>
+    <li>Berger, P. L., &amp; Luckmann, T. (1966). <em>The Social Construction of Reality</em>. New York: Doubleday.</li>
+    <li>Eagly, A. H. (1987). <em>Sex Differences in Social Behavior: A Social-Role Interpretation</em>. Hillsdale: Erlbaum.</li>
+    <li>Fakih, M. (2001). <em>Analisis Gender &amp; Transformasi Sosial</em>. Yogyakarta: Pustaka Pelajar.</li>
+    <li>KKI Warsiti, Mansour Fakih, dkk. — Modul Kesetaraan Gender, KemenPPPA RI.</li>
+    <li>Komnas Perempuan. (2024). <em>Catatan Tahunan (CATAHU) 2024</em>. Jakarta.</li>
+    <li>Republik Indonesia. UUD NRI 1945 Pasal 27, 28D, 28I, 31; UU No. 39/1999 (HAM); UU No. 7/1984 (CEDAW); UU No. 23/2004 (PKDRT); UU No. 12/2022 (TPKS); Inpres No. 9/2000 (PUG).</li>
+    <li>Kartini, R. A. (2018). <em>Habis Gelap Terbitlah Terang</em>. Jakarta: Gramedia.</li>
+    <li>AKMAL. (2026). <em>E-book PKN: Keberagaman, Lingkungan, dan Gotong Royong</em>. ABI Center Press.</li>
+  </ul>
+
+  <div class="foot-nav">
+    <a href="index.html">← Kembali ke Daftar Bab</a> |
+    <a href="#sub1">↑ Ke Atas</a> |
+    <a href="2.html">Pertemuan 2: Keberagaman Suku di Indonesia →</a>
+  </div>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="uji" id="ujian">
+  <h2>📋 Uji Formatif Pertemuan 1</h2>
+  <p class="uji-sub">Keberagaman dan Kesetaraan Gender • Bagian A: PG (10 soal × 10) • Bagian B: Essay (5 soal × 20) • Materi: konsep seks-gender, teori, dalil, bentuk ketidakadilan, dan praktik kesetaraan</p>
+  <p class="uji-sub" style="color:#fca5a5">⚠️ Lengkapi semua data dan jawaban sebelum mengirim! Jawaban terkirim sebagai email terformat ke penulis.</p>
+
+  <form id="formUji" novalidate>
+    <!-- DATA PESERTA -->
+    <div class="panel">
+      <h3>📋 Data Peserta</h3>
+      <div class="grid2">
+        <div class="field"><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+        <div class="field"><label>* NIS / NIM</label><input type="text" id="dNim" placeholder="Nomor induk sekolah/mahasiswa"></div>
+        <div class="field"><label>* Kelas / Asrama</label><input type="text" id="dKelas" placeholder="Contoh: X-2 / Asrama Putri"></div>
+        <div class="field"><label>* Asal Sekolah / Instansi</label><input type="text" id="dAsal" placeholder="Nama sekolah / kampus / lembaga"></div>
+        <div class="field"><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+        <div class="field"><label>Semester</label>
+          <select id="dSem"><option value="">Pilih Semester</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAGIAN A -->
+    <div class="panel">
+      <h3>📋 Bagian A — Pilihan Ganda</h3>
+      <div id="pgContainer"></div>
+    </div>
+
+    <!-- BAGIAN B -->
+    <div class="panel">
+      <h3>✍️ Bagian B — Essay</h3>
+      <div class="warn">⚠️ Isi semua 5 soal essay dengan jawaban Anda sendiri!</div>
+      <div id="essayContainer"></div>
+    </div>
+
+    <!-- HASIL -->
+    <div id="hasil">
+      <div class="score" id="skorPG">0</div>
+      <div class="detail" id="detailSkor">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+      <div id="kirimStatus"></div>
+    </div>
+
+    <!-- TOMBOL -->
+    <div class="uji-btns">
+      <button type="button" class="btn btn-gold" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" onclick="unduhPDF('lengkap')">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-green" onclick="unduhPDF('skor')">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-outline" style="border-color:#fff;color:#fff;background:transparent" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+      <button type="button" class="btn btn-gray" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+    <p style="text-align:center;font-size:.78rem;color:#94a3b8;margin-top:14px">Pengiriman memakai formSubmit.co. Pada pengiriman pertama, buka email <b>sulaimanakmal360@gmail.com</b> dan klik tautan aktivasi dari formSubmit agar semua respon masuk otomatis.</p>
+  </form>
+</section>
+
+<footer>
+  © 2026 AKMAL — ABI Center | 📧 <a href="mailto:sulaimanakmal360@gmail.com">sulaimanakmal360@gmail.com</a><br>
+  <a href="index.html">Beranda</a> • <a href="2.html">Pertemuan 2</a> • <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a>
+</footer>
+
+<script>
+/* ================= DATA SOAL ================= */
+const SOAL_PG = [
+ {q:"Perbedaan laki-laki dan perempuan yang bersifat biologis, kodrati, dan tetap (seperti kromosom, alat reproduksi, menstruasi) disebut...",
+  o:["Gender","Seks","Stereotip","Peran sosial"], a:1},
+ {q:"Menurut Berger & Luckmann (1966), gender merupakan hasil...",
+  o:["Konstruksi sosial melalui eksternalisasi, objektivasi, dan internalisasi","Hukum alam yang tidak berubah","Perintah konstitusi","Kebiasaan biologis"], a:0},
+ {q:"Berdasarkan QS. Al-Hujurat (49): 13, ukuran kemuliaan manusia di sisi Allah adalah...",
+  o:["Harta","Keturunan","Takwa","Gender"], a:2},
+ {q:"Hadits \"إِنَّمَا النِّسَاءُ شَقَائِقُ الرِّجَالِ\" (sesungguhnya perempuan adalah saudara kandung laki-laki) diriwayatkan oleh...",
+  o:["HR. Bukhari saja","HR. Abu Dawud dan at-Tirmidzi","HR. Muslim saja","Tidak ada dalam kitab hadits"], a:1},
+ {q:"Anggapan umum \"perempuan terlalu emosional untuk memimpin\" termasuk bentuk ketidakadilan gender berupa...",
+  o:["Marginalisasi","Subordinasi","Stereotip","Kekerasan"], a:2},
+ {q:"Manakah yang merupakan ciri SEKS (kodrat), bukan gender?",
+  o:["Mencari nafkah","Menyusui anak","Memasak","Menangis"], a:1},
+ {q:"Landasan hukum Indonesia yang meratifikasi Konvensi CEDAW (penghapusan diskriminasi terhadap perempuan) adalah...",
+  o:["UU No. 7 Tahun 1984","UU No. 20 Tahun 2003","UU No. 14 Tahun 2005","UU No. 23 Tahun 2002"], a:0},
+ {q:"Kesetaraan gender paling tepat diartikan sebagai...",
+  o:["Perempuan dan laki-laki disamakan dalam segala hal tanpa kecuali","Kesamaan kesempatan, akses, partisipasi, dan perlindungan tanpa diskriminasi","Perempuan mengungguli laki-laki","Laki-laki tetap menjadi prioritas utama"], a:1},
+ {q:"Berikut yang BUKAN termasuk lima bentuk ketidakadilan gender menurut Mansour Fakih adalah...",
+  o:["Marginalisasi","Subordinasi","Beban ganda","Demokratisasi"], a:3},
+ {q:"Contoh penerapan kesetaraan gender di lingkungan sekolah adalah...",
+  o:["Hanya siswa laki-laki yang boleh jadi ketua OSIS","Ketua kelas dipilih berdasarkan kompetensi tanpa memandang gender","Siswa perempuan dilarang ikut ekskul robotik","Guru hanya memberi PR kepada siswa laki-laki"], a:1}
+];
+const SOAL_ESSAY = [
+ "Jelaskan perbedaan seks dan gender beserta masing-masing dua contoh konkret! Mengapa pemahaman ini penting sebelum membicarakan kesetaraan?",
+ "Analisislah QS. An-Nisa (4): 1 dan QS. Al-Hujurat (49): 13! Apa implikasi kedua ayat tersebut terhadap sikap kita terhadap keberagaman dan kesetaraan gender?",
+ "Uraikan lima bentuk ketidakadilan gender menurut Mansour Fakih, dan berikan satu contoh nyata masing-masing dalam kehidupan masyarakat Indonesia!",
+ "Sebutkan tiga stereotip gender yang pernah Anda dengar di lingkungan Anda, lalu rancang tiga strategi mengatasinya di tingkat sekolah!",
+ "Kesetaraan tidak berarti keseragaman. Diskusikan pernyataan ini dengan mencontohkan perbedaan peran dalam keluarga (mis. nafkah dan pengasuhan) yang tetap berpijak pada prinsip keadilan!"
+];
+const EMAIL = "sulaimanakmal360@gmail.com";
+let skorPG = 0, sudahKirim = false;
+
+/* ================= RENDER SOAL ================= */
+const pgC = document.getElementById("pgContainer");
+SOAL_PG.forEach((s,i)=>{
+  let html = `<div class="q"><div class="qt">${i+1}. ${s.q}</div>`;
+  ["a","b","c","d"].forEach((L,j)=>{
+    html += `<label><input type="radio" name="pg${i}" value="${j}"> ${L}. ${s.o[j]}</label>`;
+  });
+  html += `</div>`;
+  pgC.insertAdjacentHTML("beforeend", html);
+});
+const esC = document.getElementById("essayContainer");
+SOAL_ESSAY.forEach((q,i)=>{
+  esC.insertAdjacentHTML("beforeend",
+   `<div class="q"><div class="qt">${i+1}. ${q}</div><textarea id="es${i}" placeholder="Tulis jawaban Anda di sini..."></textarea></div>`);
+});
+
+/* ================= VALIDASI & SKOR ================= */
+function getData(){
+  return {
+    nama: v("dNama"), nim: v("dNim"), kelas: v("dKelas"),
+    asal: v("dAsal"), tanggal: v("dTanggal"), sem: v("dSem")
+  };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+function hitungSkor(){
+  skorPG = 0;
+  SOAL_PG.forEach((s,i)=>{
+    const r = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(r && +r.value === s.a) skorPG += 10;
+  });
+  return skorPG;
+}
+function validasi(){
+  const d = getData();
+  if(!d.nama || !d.nim || !d.kelas || !d.asal){ alert("⚠️ Lengkapi Data Peserta (Nama, NIS/NIM, Kelas, Asal Sekolah) terlebih dahulu!"); return false; }
+  for(let i=0;i<10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)){ alert(`⚠️ Soal PG nomor ${i+1} belum dijawab!`); return false; } }
+  for(let i=0;i<5;i++){ if(v("es"+i).length < 5){ alert(`⚠️ Essay nomor ${i+1} belum dijawab!`); return false; } }
+  return true;
+}
+function tampilkanHasil(){
+  hitungSkor();
+  document.getElementById("skorPG").textContent = skorPG;
+  document.getElementById("detailSkor").textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): menunggu penilaian guru | Predikat: ${skorPG>=80?"SANGAT BAIK":skorPG>=70?"BAIK":skorPG>=60?"CUKUP":"PERLU REMEDIAL"}`;
+  document.getElementById("hasil").style.display = "block";
+  document.getElementById("hasil").scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+/* ================= KIRIM EMAIL (formSubmit.co) ================= */
+function payloadEmail(tipe){
+  const d = getData();
+  let pgJawab = "";
+  SOAL_PG.forEach((s,i)=>{
+    const r = document.querySelector(`input[name="pg${i}"]:checked`);
+    const huruf = ["a","b","c","d"][+r.value];
+    pgJawab += `${i+1}. ${huruf} (${s.o[+r.value]}) | Benar: ${["a","b","c","d"][s.a]} ${r.value==s.a?"✔":"✘"}\n`;
+  });
+  const obj = {
+    _subject: tipe==="dosen" ? `📊 Skor Uji Formatif Pertemuan 1 (PKN) — ${d.nama}` : `✉️ Jawaban Uji Formatif Pertemuan 1 — E-book PKN — ${d.nama}`,
+    _template: "table", _captcha: "false",
+    "Nama": d.nama, "NIS/NIM": d.nim, "Kelas/Asrama": d.kelas, "Asal Sekolah/Instansi": d.asal,
+    "Tanggal Ujian": d.tanggal || "-", "Semester": d.sem || "-",
+    "Nilai PG (100)": skorPG,
+    "Jawaban PG": pgJawab,
+    "Essay 1": v("es0"), "Essay 2": v("es1"), "Essay 3": v("es2"), "Essay 4": v("es3"), "Essay 5": v("es4"),
+    "Sumber": "E-book PKN — Pertemuan 1: Keberagaman & Kesetaraan Gender (AKMAL, ABI Center)"
+  };
+  if(tipe==="dosen"){ delete obj["Jawaban PG"]; } // kirim skor + identitas saja
+  return obj;
+}
+async function kirimKeEmail(tipe){
+  const status = document.getElementById("kirimStatus");
+  status.textContent = "⏳ Mengirim...";
+  try{
+    const fd = new FormData();
+    const p = payloadEmail(tipe);
+    Object.entries(p).forEach(([k,val])=> fd.append(k,val));
+    const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:"POST",body:fd});
+    const json = await res.json();
+    if(json.success === "true" || json.success === true){
+      status.innerHTML = "✅ Jawaban berhasil dikirim ke email penulis (sulaimanakmal360@gmail.com).";
+      status.style.color = "#16a34a";
+    } else { throw new Error(); }
+  }catch(e){
+    status.innerHTML = "❌ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol kirim lagi. (Catatan: aktivasi awal formSubmit perlu dilakukan via email penulis.)";
+    status.style.color = "#dc2626";
+  }
+}
+function kirimJawaban(){
+  if(!validasi()) return;
+  tampilkanHasil();
+  sudahKirim = true;
+  kirimKeEmail("ujian");
+}
+function kirimEmailDosen(){
+  if(!sudahKirim){ alert("⚠️ Klik 'KIRIM JAWABAN & LIHAT HASIL' terlebih dahulu!"); return; }
+  kirimKeEmail("dosen");
+}
+
+/* ================= PDF ================= */
+function unduhPDF(mode){
+  if(!validasi()){ return; }
+  tampilkanHasil();
+  const d = getData();
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({unit:"mm",format:"a4"});
+  let y = 15;
+  const W = 190, M = 10;
+  function line(txt, size=10, style="normal", gap=5){
+    doc.setFont("helvetica", style); doc.setFontSize(size);
+    const rows = doc.splitTextToSize(txt, W);
+    rows.forEach(r=>{ if(y>280){doc.addPage(); y=15;} doc.text(r, M, y); y+=size*0.45; });
+    y += gap;
+  }
+  line("UJI FORMATIF — E-BOOK PKN",14,"bold",1);
+  line("Pertemuan 1: Keberagaman dan Kesetaraan Gender — AKMAL (ABI Center)",10,"italic",6);
+  line(`Nama: ${d.nama}   |   NIS/NIM: ${d.nim}   |   Kelas/Asrama: ${d.kelas}`,10,"normal",1);
+  line(`Asal: ${d.asal}   |   Tanggal: ${d.tanggal||"-"}   |   Semester: ${d.sem||"-"}`,10,"normal",4);
+  line(`NILAI BAGIAN A (PG): ${skorPG} / 100`,12,"bold",2);
+  line("BAGIAN B (Essay): menunggu penilaian guru.",10,"italic",6);
+  if(mode==="lengkap"){
+    line("JAWABAN PILIHAN GANDA",11,"bold",2);
+    SOAL_PG.forEach((s,i)=>{
+      const r = document.querySelector(`input[name="pg${i}"]:checked`);
+      const huruf = ["a","b","c","d"][+r.value];
+      line(`${i+1}. Jawaban: ${huruf}. ${s.o[+r.value]}  [Kunci: ${["a","b","c","d"][s.a]}] ${r.value==s.a?"(BENAR)":"(SALAH)"}`,9,"normal",1);
+    });
+    y+=4; line("JAWABAN ESSAY",11,"bold",2);
+    SOAL_ESSAY.forEach((q,i)=>{
+      line(`${i+1}. ${q}`,9,"bold",1);
+      line(`Jawaban: ${v("es"+i)}`,9,"normal",3);
+    });
+    doc.save(`Uji-Formatif-Pertemuan1-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+  } else {
+    line("REKAP SKOR",11,"bold",2);
+    line(`Skor PG: ${skorPG}/100 | Predikat: ${skorPG>=80?"SANGAT BAIK":skorPG>=70?"BAIK":skorPG>=60?"CUKUP":"PERLU REMEDIAL"}`,10,"normal",2);
+    doc.save(`Skor-Pertemuan1-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+  }
+}
+
+/* ================= RESET ================= */
+function mulaiUlang(){
+  if(!confirm("Mulai ulang ujian? Semua jawaban dan skor akan dihapus.")) return;
+  document.querySelectorAll('input[type="radio"]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ["dNama","dNim","dKelas","dAsal","dTanggal","dSem"].forEach(id=>document.getElementById(id).value="");
+  skorPG = 0; sudahKirim = false;
+  document.getElementById("hasil").style.display = "none";
+  document.getElementById("kirimStatus").textContent = "";
+  window.scrollTo({top:document.getElementById("ujian").offsetTop-70,behavior:"smooth"});
+}
+</script>
+</body>
+</html>

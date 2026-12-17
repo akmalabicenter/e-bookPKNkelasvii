@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2 — Keberagaman Suku di Indonesia | E-book PKN AKMAL</title>
+<meta name="description" content="Pertemuan 2 E-book PKN: Keberagaman Suku di Indonesia — teori etnisitas, ciri suku bangsa, dalil Al-Qur'an & Hadits, etnosentrisme, dan strategi persatuan.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+  :root{--primary:#b71c1c;--primary-dark:#7f0000;--dark:#1f2430;--accent:#f6a821;--bg:#faf7f2;--card:#fff;--text:#333;--muted:#6b7280}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:var(--primary);text-decoration:none}
+  nav{position:sticky;top:0;z-index:100;background:var(--dark);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;flex-wrap:wrap;gap:10px}
+  nav .logo{font-weight:800}
+  nav .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#e5e7eb;font-size:.9rem;font-weight:600}
+  nav ul a:hover{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 5%}
+  header.hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:60px 5% 40px;text-align:center}
+  header.hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);padding:4px 16px;border-radius:20px;font-size:.8rem;letter-spacing:1px;margin-bottom:14px}
+  header.hero h1{font-size:2rem;margin-bottom:10px}
+  header.hero p{opacity:.92;max-width:680px;margin:0 auto}
+  .hero-btns{text-align:center;margin:26px 5% 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:50px;font-weight:700;font-size:.9rem;transition:.25s;border:none;cursor:pointer}
+  .btn-gold{background:var(--accent);color:var(--dark)}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.3)}
+  .btn-outline{border:2px solid var(--primary);color:var(--primary);background:#fff}
+  .btn-outline:hover{background:var(--primary);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{background:#000}
+  .btn-green{background:#16a34a;color:#fff}
+  .btn-green:hover{background:#15803d}
+  .btn-blue{background:#2563eb;color:#fff}
+  .btn-blue:hover{background:#1d4ed8}
+  .btn-gray{background:#64748b;color:#fff}
+  .btn-gray:hover{background:#475569}
+  section.bab{background:var(--card);border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.07);padding:40px;margin:30px auto;max-width:960px}
+  section.bab h2{color:var(--primary-dark);font-size:1.5rem;margin:26px 0 12px;border-left:6px solid var(--accent);padding-left:14px}
+  section.bab h2:first-child{margin-top:0}
+  section.bab h3{color:var(--primary);font-size:1.15rem;margin:22px 0 10px}
+  section.bab p{margin-bottom:14px;text-align:justify}
+  section.bab ul,section.bab ol{margin:0 0 14px 26px}
+  section.bab li{margin-bottom:7px}
+  .video-box{background:#0f172a;color:#fff;border-radius:14px;padding:28px;text-align:center;margin:26px 0}
+  .video-box .play{font-size:2.4rem}
+  .video-box p{color:#cbd5e1;font-size:.9rem;text-align:center}
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0;border-left:6px solid}
+  .box h4{margin-bottom:8px;font-size:1.05rem}
+  .box p{margin-bottom:8px;font-size:.95rem}
+  .konsep{background:#fdf3e7;border-color:var(--accent)}
+  .kasus{background:#eef6ff;border-color:#2563eb}
+  .refleksi{background:#f0fdf4;border-color:#16a34a}
+  .dalil{background:#fff8ec;border-color:#b71c1c}
+  .dalil .ar{font-size:1.45rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New','Amiri','Times New Roman',serif;line-height:2.2;margin:10px 0;color:var(--primary-dark)}
+  .tips{background:#f5f3ff;border-color:#7c3aed}
+  .peringatan{background:#fdecea;border-color:#dc2626}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.9rem;background:#fff}
+  th{background:var(--primary);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #eee;vertical-align:top}
+  tr:nth-child(even) td{background:#fafafa}
+  .foot-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:30px;padding-top:18px;border-top:2px dashed #e5e7eb;font-weight:700;font-size:.9rem}
+  .uji{background:var(--dark);color:#fff;border-radius:18px;padding:40px;margin:40px auto;max-width:960px}
+  .uji h2{text-align:center;color:var(--accent);font-size:1.5rem;margin-bottom:6px}
+  .uji .uji-sub{text-align:center;color:#cbd5e1;font-size:.9rem;margin-bottom:24px}
+  .panel{background:#fff;color:var(--text);border-radius:12px;padding:22px;margin-bottom:18px}
+  .panel h3{color:var(--primary-dark);font-size:1.05rem;margin-bottom:12px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .field label{display:block;font-weight:700;font-size:.82rem;margin-bottom:4px;color:var(--dark)}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1.5px solid #d1d5db;border-radius:8px;font:inherit;font-size:.9rem}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--primary)}
+  .q{background:#fff;border:1.5px solid #e5e7eb;border-radius:10px;padding:16px 18px;margin-bottom:12px}
+  .q .qt{font-weight:700;margin-bottom:8px;font-size:.93rem}
+  .q label{display:block;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:.9rem}
+  .q label:hover{background:#fdf3e7}
+  .q input{margin-right:8px}
+  .q textarea{min-height:90px}
+  .warn{font-size:.8rem;color:#dc2626;font-weight:700;margin-bottom:10px}
+  #hasil{display:none;background:#fff;border-radius:12px;padding:24px;text-align:center;margin:18px 0}
+  #hasil .score{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  #hasil .detail{color:var(--muted);font-size:.9rem}
+  #kirimStatus{font-weight:700;margin-top:10px;min-height:22px}
+  .uji-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+  footer{text-align:center;padding:30px 5%;color:var(--muted);font-size:.88rem}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}section.bab,.uji{padding:24px 18px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">📘 E-BOOK <span>PKN</span></div>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+    <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <span class="tag">PERTEMUAN 2 • BAB 1 — KEBERAGAMAN</span>
+  <h1>Keberagaman Suku di Indonesia</h1>
+  <p>Mengenal lebih dari 1.300 suku bangsa di Nusantara: asal-usul, ciri khas, teori etnisitas, landasan hukum, dalil Al-Qur'an dan Hadits, serta strategi menjaga persatuan di tengah perbedaan suku.</p>
+</header>
+
+<div class="hero-btns">
+  <a class="btn btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+  <a class="btn btn-dark" href="3.html">Pertemuan 3 →</a>
+</div>
+
+<!-- ================= MATERI ================= -->
+<section class="bab" id="sub1">
+  <h2>Pendahuluan</h2>
+  <p>Indonesia adalah negara kepulauan terbesar di dunia, membentang dari Sabang sampai Merauke sepanjang lebih dari 5.000 kilometer. Di atas 17.000 pulaunya, hidup lebih dari <strong>1.340 suku bangsa</strong> (BPS, 2020) dengan bahasa, adat, kesenian, dan sistem kepercayaan yang khas. Keberagaman ini bukan kebetulan — ia adalah hasil dari proses sejarah panjang: migrasi manusia purba, perdagangan rempah, penyebaran agama, kolonialisme, dan interaksi antarpulau selama ribuan tahun.</p>
+  <p>Suku bangsa (etnis) adalah kelompok manusia yang terikat oleh kesadaran akan identitas bersama, biasanya ditandai oleh kesamaan bahasa, adat istiadat, sistem kekerabatan, kesenian, dan wilayah asal. Namun, identitas suku bukan sesuatu yang kaku — ia cair, dinamis, dan sering kali tumpang tindih dengan identitas agama, kelas, dan nasional.</p>
+  <p>Mengapa topik ini penting dalam PKN? Karena sejarah Indonesia penuh dengan pelajaran pahit: konflik antar-suku di Sampit (2001), Poso (1998–2001), dan Sambas (1999) mengingatkan kita bahwa ketika perbedaan suku dipolitisasi, yang hancur bukan hanya nyawa, tetapi juga fondasi <em>Bhinneka Tunggal Ika</em>. Sebaliknya, ketika perbedaan dirayakan — seperti pada upacara <em>Sekaten</em> di Yogyakarta, <em>Tor-Tor</em> di Sumatera Utara, atau <em>Rambu Solo</em> di Toraja — ia menjadi kekayaan yang memperkaya identitas nasional.</p>
+  <p>Pertemuan ini mengajak kita memahami suku bukan sebagai "label" yang memisahkan, melainkan sebagai <strong>jejak peradaban</strong> yang patut dipelajari, dihormati, dan dilestarikan — dalam bingkai Negara Kesatuan Republik Indonesia.</p>
+
+  <div class="video-box">
+    <div class="play">▶️</div>
+    <h4>Video: Peta Suku Bangsa Indonesia</h4>
+    <p>Saksikan dokumenter singkat tentang persebaran suku-suku besar di Indonesia, bahasa daerah, dan rumah adat khas masing-masing daerah.</p>
+    <p style="opacity:.6">Sumber: Youtube / Kanal Pendidikan</p>
+  </div>
+
+  <div class="box konsep">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Suku Bangsa (Etnis):</strong> Kelompok manusia yang memiliki kesadaran bersama akan identitas, biasanya ditandai kesamaan bahasa, adat, kesenian, sistem kekerabatan, dan wilayah asal.</p>
+    <p><strong>Etnosentrisme:</strong> Sikap menilai budaya orang lain dengan menggunakan ukuran budaya sendiri — sering kali disertai anggapan bahwa budayanya lebih unggul.</p>
+    <p><strong>Primordialisme:</strong> Ikatan kuat seseorang terhadap kelompok asal (suku, agama, daerah) yang bersifat alamiah, tetapi dapat menjadi positif (solidaritas) atau negatif (fanatisme).</p>
+    <p><strong>Integrasi Nasional:</strong> Proses penyatuan berbagai kelompok sosial-budaya ke dalam satu kesatuan identitas bangsa yang lebih luas.</p>
+  </div>
+
+  <div class="box kasus">
+    <h4>📖 Studi Kasus 1: "Kamu Suku Apa?" — Pertanyaan yang Terjebak</h4>
+    <p>Di sebuah SMA di Jakarta, seorang siswa baru bernama Dayu dari Bali ditanya teman sekelasnya, "Kamu suku apa?" Saat Dayu menjawab "Bali," seorang teman lain berkomentar, "Oh, kamu pasti jago menari ya? Bisa dong tampil di acara kelas!" Dayu merasa tidak nyaman — ia tidak suka menari, dan ia ingin dikenal karena prestasinya di bidang sains, bukan stereotip sukunya.</p>
+    <p><strong>Pembelajaran:</strong> Pertanyaan "suku apa?" sering kali tidak bermaksud jahat, tetapi dapat menjebak kita ke dalam <em>stereotip etnis</em>. Mengenal suku seseorang boleh, tetapi <strong>menilai seseorang berdasarkan sukunya</strong> adalah bentuk reduksi identitas. Setiap individu lebih besar dari label sukunya.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik Indonesia</h4>
+    <p>Coba sebutkan tiga suku yang kamu kenal selain sukumu sendiri. Apa yang kamu ketahui tentang bahasa, makanan khas, atau rumah adat mereka? Jika kamu kesulitan menjawab, itu tanda bahwa pendidikan kita belum cukup membuka jendela keberagaman. Pertemuan ini adalah langkah kecil untuk membuka jendela itu — karena <strong>bangsa yang kuat bukan bangsa yang seragam, tetapi bangsa yang mengenal dan menghormati perbedaannya</strong>.</p>
+  </div>
+
+  <h2>1.1 Landasan Teoretis: Apa Itu Suku Bangsa?</h2>
+
+  <h3>1.1.1 Definisi Suku Bangsa</h3>
+  <p>Para ahli memberikan definisi yang beragam tentang suku bangsa. Berikut beberapa pandangan penting:</p>
+  <table>
+    <tr><th>Ahli</th><th>Definisi</th><th>Fokus</th></tr>
+    <tr><td>Hassan Shadily (1981)</td><td>Suku bangsa adalah golongan manusia yang terikat oleh kesadaran dan identitas akan kesatuan kebudayaan</td><td>Kesadaran identitas &amp; kebudayaan</td></tr>
+    <tr><td>Max Weber (1978)</td><td>Kelompok etnis adalah kelompok yang memiliki keyakinan subjektif akan kesamaan asal-usul karena persamaan penampilan fisik, adat, atau kenangan kolektif</td><td>Keyakinan subjektif &amp; asal-usul</td></tr>
+    <tr><td>Fredrik Barth (1969)</td><td>Batas etnis (ethnic boundary) lebih penting daripada isi budaya — yang membuat kelompok etnis bertahan adalah cara mereka membedakan "kami" vs "mereka"</td><td>Batas sosial (boundary)</td></tr>
+    <tr><td>Anthony D. Smith (1986)</td><td>Komunitas etnis memiliki nama kolektif, mitos leluhur bersama, sejarah bersama, budaya bersama, keterikatan pada wilayah, dan solidaritas</td><td>Enam ciri komunitas etnis</td></tr>
+    <tr><td>Koentjaraningrat (1996)</td><td>Suku bangsa adalah golongan manusia yang terikat oleh kesadaran dan identitas akan kesatuan kebudayaan yang biasanya diperkuat oleh kesamaan bahasa dan adat</td><td>Kesatuan kebudayaan &amp; bahasa</td></tr>
+  </table>
+  <p><strong>Contoh konkret:</strong> Suku Minangkabau memiliki nama kolektif ("Minang"), mitos leluhur (Tambo Minangkabau), adat matrilineal, bahasa Minang, keterikatan pada wilayah Sumatera Barat, dan masakan rendang sebagai simbol budaya. Semua ini membentuk identitas etnis yang khas — sekaligus terbuka untuk berinteraksi dengan suku lain.</p>
+
+  <h3>1.1.2 Teori Pembentukan Identitas Etnis</h3>
+  <p>Ada tiga perspektif utama dalam ilmu sosial tentang bagaimana identitas etnis terbentuk:</p>
+  <table>
+    <tr><th>Teori</th><th>Inti Pemikiran</th><th>Contoh</th><th>Kelebihan &amp; Kekurangan</th></tr>
+    <tr><td><strong>Primordial</strong> (Geertz, 1963)</td><td>Identitas etnis adalah "given" — melekat sejak lahir melalui darah, bahasa ibu, dan adat. Bersifat alamiah dan sulit diubah.</td><td>Seorang anak Batak yang tumbuh di Jawa tetap merasa "Batak" karena marga, bahasa, dan adat yang diwariskan orang tua.</td><td>✅ Menjelaskan kekuatan ikatan etnis. ❌ Cenderung esensialis, mengabaikan perubahan.</td></tr>
+    <tr><td><strong>Konstruktivis</strong> (Barth, 1969)</td><td>Identitas etnis adalah konstruksi sosial yang dibentuk melalui interaksi. "Kami" vs "Mereka" diciptakan, bukan ditakdirkan.</td><td>Orang Minang di perantauan mulai menyebut diri "Padang" saat berinteraksi dengan suku lain — identitas itu menguat karena kontras.</td><td>✅ Menjelaskan dinamika identitas. ❌ Kadang meremehkan akar historis.</td></tr>
+    <tr><td><strong>Instrumentalis</strong> (Cohen, 1974)</td><td>Identitas etnis digunakan sebagai alat untuk mencapai kepentingan tertentu (politik, ekonomi).</td><td>Kampanye politik yang mengangkat isu "putra daerah" untuk meraup suara.</td><td>✅ Menjelaskan politisasi etnis. ❌ Mereduksi identitas menjadi alat semata.</td></tr>
+  </table>
+  <p>Ketiga teori ini saling melengkapi. Identitas etnis memang memiliki akar primordial (bahasa ibu, adat), tetapi juga dibentuk melalui interaksi (konstruktivis), dan kadang dimanfaatkan untuk kepentingan tertentu (instrumentalis). Memahami ketiganya membantu kita membaca fenomena seperti <em>politik identitas</em> di era digital.</p>
+
+  <h3>1.1.3 Perspektif Islam: Keberagaman Suku sebagai Sunnatullah</h3>
+  <p>Islam memandang keberagaman suku bukan sebagai masalah, melainkan sebagai <strong>sunnatullah</strong> (ketetapan Allah) yang memiliki tujuan mulia: <em>ta'aruf</em> (saling mengenal). Berikut dalil-dalil yang menjadi landasan:</p>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 1 — QS. Al-Hujurat (49): 13 — Saling Mengenal</h4>
+    <p class="ar">يَا أَيُّهَا النَّاسُ اِنَّا خَلَقْنٰكُمْ مِّنْ ذَكَرٍ وَّاُنْثٰى وَجَعَلْنٰكُمْ شُعُوْبًا وَّقَبَاۤىِٕلَ لِتَعَارَفُوْا</p>
+    <p>"Wahai manusia, sungguh Kami telah menciptakan kamu dari seorang laki-laki dan perempuan, <strong>menjadikan kamu berbangsa-bangsa (syu'ūban) dan bersuku-suku (qabā'il)</strong> agar kamu saling mengenal (li-ta'ārafū)..."</p>
+    <p><strong>Implikasi:</strong> Kata <em>syu'ūb</em> (bangsa-bangsa) dan <em>qabā'il</em> (suku-suku) menunjukkan bahwa perbedaan etnis adalah <em>desain ilahi</em>, bukan kecelakaan sejarah. Tujuannya: <strong>ta'aruf</strong> — saling mengenal, bukan saling menjauhi atau saling menaklukkan.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 2 — QS. Ar-Rum (30): 22 — Perbedaan Bahasa &amp; Warna Kulit</h4>
+    <p class="ar">وَمِنْ اٰيٰتِهٖ خَلْقُ السَّمٰوٰتِ وَالْاَرْضِ وَاخْتِلَافُ اَلْسِنَتِكُمْ وَاَلْوَانِكُمْ ۗاِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّلْعٰلِمِيْنَ</p>
+    <p>"Dan di antara tanda-tanda (kebesaran)-Nya ialah <strong>menciptakan langit dan bumi dan perbedaan bahasa dan warna kulitmu</strong>. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda bagi orang-orang yang mengetahui."</p>
+    <p><strong>Implikasi:</strong> Perbedaan bahasa (ciri utama suku) dan warna kulit (ciri ras) adalah <em>ayat kauniyah</em> — tanda kebesaran Allah. Menghina bahasa atau warna kulit orang lain sama dengan mengingkari tanda kebesaran-Nya.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 3 — QS. Al-Maidah (5): 48 — Berlomba dalam Kebaikan</h4>
+    <p class="ar">وَلَوْ شَاۤءَ اللّٰهُ لَجَعَلَكُمْ اُمَّةً وَّاحِدَةً وَلٰكِنْ لِّيَبْلُوَكُمْ فِيْ مَاۤ اٰتٰىكُمْ فَاسْتَبِقُوا الْخَيْرٰتِ</p>
+    <p>"Dan sekiranya Allah menghendaki, niscaya Dia jadikan kamu satu umat (saja), tetapi Allah hendak menguji kamu terhadap karunia yang telah diberikan-Nya kepadamu, <strong>maka berlomba-lombalah berbuat kebajikan</strong>..."</p>
+    <p><strong>Implikasi:</strong> Allah <em>sengaja</em> tidak menjadikan manusia satu suku. Kompetisi yang dianjurkan bukan kompetisi suku, melainkan <em>fastabiqul khairat</em> — berlomba dalam kebaikan lintas suku.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 4 — Hadits: Larangan Menghina Suku Lain</h4>
+    <p class="ar">لَيْسَ الْعَرَبِيُّ بِأَفْضَلَ مِنَ الْعَجَمِيِّ وَلَا الْعَجَمِيُّ بِأَفْضَلَ مِنَ الْعَرَبِيِّ وَلَا الْأَحْمَرُ بِأَفْضَلَ مِنَ الْأَسْوَدِ وَلَا الْأَسْوَدُ بِأَفْضَلَ مِنَ الْأَحْمَرِ إِلَّا بِالتَّقْوَى وَالْعَمَلِ الصَّالِحِ</p>
+    <p>"Orang Arab tidak lebih unggul dari orang non-Arab, dan orang non-Arab tidak lebih unggul dari orang Arab; <strong>orang kulit merah tidak lebih unggul dari kulit hitam, dan kulit hitam tidak lebih unggul dari kulit merah</strong> — kecuali karena takwa dan amal saleh." (HR. Ahmad no. 22978 — shahih)</p>
+    <p><strong>Implikasi:</strong> Hadits ini secara eksplisit menolak superioritas etnis dan ras. Prinsip ini berlaku universal: orang Jawa tidak lebih unggul dari orang Papua, orang Batak tidak lebih unggul dari orang Sunda — kecuali dalam takwa dan amal.</p>
+  </div>
+
+  <h2>1.2 Peta Suku Bangsa di Indonesia</h2>
+  <p>Berdasarkan data BPS (2020), Indonesia memiliki lebih dari 1.340 suku bangsa. Berikut sepuluh suku terbesar berdasarkan jumlah penduduk:</p>
+  <table>
+    <tr><th>No.</th><th>Suku</th><th>Wilayah Utama</th><th>Bahasa</th><th>Adat Khas</th><th>Rumah Adat</th><th>Makanan Khas</th></tr>
+    <tr><td>1</td><td>Jawa</td><td>Jawa Tengah, DIY, Jawa Timur</td><td>Bahasa Jawa</td><td>Sekaten, Grebeg</td><td>Joglo</td><td>Gudeg, Rawon</td></tr>
+    <tr><td>2</td><td>Sunda</td><td>Jawa Barat, Banten</td><td>Bahasa Sunda</td><td>Seren Taun</td><td>Julang Ngapak</td><td>Karedok, Surabi</td></tr>
+    <tr><td>3</td><td>Melayu</td><td>Sumatera Timur, Kalimantan Barat, Riau</td><td>Bahasa Melayu</td><td>Balimau, Batanghari</td><td>Balai Adat</td><td>Gulai, Mie Celor</td></tr>
+    <tr><td>4</td><td>Batak</td><td>Sumatera Utara</td><td>Bahasa Batak (6 sub-suku)</td><td>Ulos, Tor-Tor</td><td>Bolag</td><td>Saksang, Naniura</td></tr>
+    <tr><td>5</td><td>Madura</td><td>Pulau Madura, Jawa Timur</td><td>Bahasa Madura</td><td>Karapan Sapi</td><td>Tanean Lanjhang</td><td>Sate Madura</td></tr>
+    <tr><td>6</td><td>Betawi</td><td>DKI Jakarta</td><td>Bahasa Betawi</td><td>Lenong, Ondel-ondel</td><td>Rumah Kebaya</td><td>Kerak Telor, Soto Betawi</td></tr>
+    <tr><td>7</td><td>Minangkabau</td><td>Sumatera Barat</td><td>Bahasa Minang</td><td>Adat matrilineal, Tabuik</td><td>Rumah Gadang</td><td>Rendang, Dendeng Balado</td></tr>
+    <tr><td>8</td><td>Bugis-Makassar</td><td>Sulawesi Selatan</td><td>Bahasa Bugis/Makassar</td><td>Mappalili, Passa Tedong</td><td>Balla Lompoa</td><td>Coto, Pallubasa</td></tr>
+    <tr><td>9</td><td>Bali</td><td>Pulau Bali</td><td>Bahasa Bali</td><td>Nyepi, Galungan</td><td>Rumah Gapura Candi Bentar</td><td>Ayam Betutu, Lawar</td></tr>
+    <tr><td>10</td><td>Tionghoa-Indonesia</td><td>Tersebar (Kalbar, Bangka, Jakarta)</td><td>Bahasa Indonesia, Hokkien, dll.</td><td>Imlek, Cap Go Meh</td><td>Rumah Pecinan</td><td>Bakpia, Lumpia</td></tr>
+  </table>
+  <p><strong>Catatan penting:</strong> Tabel ini hanya menampilkan sepuluh suku besar. Masih ada ratusan suku lain yang sama berharganya: <em>Dayak</em> (Kalimantan), <em>Asmat</em> dan <em>Dani</em> (Papua), <em>Sasak</em> (Lombok), <em>Tolaki</em> (Sulawesi Tenggara), <em>Nias</em> (Sumatera Utara), <em>Ambon</em> (Maluku), dan banyak lagi. Setiap suku adalah <strong>arsip peradaban</strong> yang tak tergantikan.</p>
+
+  <h3>1.2.1 Ciri-Ciri Suku Bangsa</h3>
+  <p>Menurut Koentjaraningrat, suatu kelompok dapat disebut suku bangsa jika memiliki ciri-ciri berikut:</p>
+  <ul>
+    <li><strong>Kesamaan bahasa</strong> — bahasa ibu yang dituturkan dalam komunikasi sehari-hari</li>
+    <li><strong>Kesamaan adat istiadat</strong> — sistem norma, upacara, dan hukum adat</li>
+    <li><strong>Kesamaan kesenian</strong> — tari, musik, sastra, arsitektur khas</li>
+    <li><strong>Kesamaan sistem kekerabatan</strong> — patrilineal (Batak), matrilineal (Minang), parental (Jawa)</li>
+    <li><strong>Kesamaan wilayah asal</strong> — tanah leluhur (homeland)</li>
+    <li><strong>Kesadaran identitas bersama</strong> — perasaan "kami" sebagai satu kelompok</li>
+  </ul>
+
+  <div class="box kasus">
+    <h4>📖 Studi Kasus 2: Bahasa Daerah yang Terancam Punah</h4>
+    <p>Menurut UNESCO, dari sekitar 700 bahasa daerah di Indonesia, <strong>lebih dari 100 bahasa terancam punah</strong> dalam 20–30 tahun ke depan. Salah satunya adalah bahasa <em>Tandia</em> di Papua Barat yang penuturnya tinggal kurang dari 50 orang, kebanyakan lansia. Ketika penutur terakhir meninggal, seluruh kosakata, cerita rakyat, dan pengetahuan lokal tentang alam yang tersimpan dalam bahasa itu ikut hilang.</p>
+    <p><strong>Pembelajaran:</strong> Bahasa adalah <em>jendela budaya</em>. Melestarikan bahasa daerah bukan berarti menolak bahasa Indonesia — melainkan memperkaya khazanah bangsa. Program seperti <em>Mata Pelajaran Muatan Lokal</em> dan <em>Kamus Daring Bahasa Daerah</em> dari Kemendikbud adalah langkah positif yang perlu didukung.</p>
+  </div>
+
+  <h2>1.3 Bentuk-Bentuk Sikap Terhadap Keberagaman Suku</h2>
+  <p>Sikap manusia terhadap keberagaman suku berada pada spektrum — dari yang paling positif hingga paling negatif:</p>
+  <table>
+    <tr><th>Sikap</th><th>Pengertian</th><th>Contoh</th><th>Dampak</th></tr>
+    <tr><td><strong>Etnosentrisme</strong></td><td>Menilai budaya lain dengan ukuran budaya sendiri, menganggap budayanya paling benar</td><td>"Masakan Padang paling enak, masakan lain hambar semua"</td><td>Menyempitnya wawasan, potensi konflik</td></tr>
+    <tr><td><strong>Stereotip Etnis</strong></td><td>Pelabelan umum terhadap suku tertentu</td><td>"Orang Batak keras-keras", "Orang Jawa lembut tapi tidak jujur"</td><td>Prasangka, diskriminasi</td></tr>
+    <tr><td><strong>Prejudis (Prasangka)</strong></td><td>Penilaian negatif tanpa dasar pengetahuan yang cukup</td><td>Tidak mau berteman dengan seseorang hanya karena sukunya</td><td>Eksklusi sosial</td></tr>
+    <tr><td><strong>Diskriminasi Etnis</strong></td><td>Tindakan nyata yang membedakan perlakuan berdasarkan suku</td><td>Penolakan sewa kos dengan tulisan "Tidak menerima suku X"</td><td>Pelanggaran HAM, konflik</td></tr>
+    <tr><td><strong>Primordialisme Positif</strong></td><td>Kebanggaan pada budaya sendiri tanpa merendahkan yang lain</td><td>Bangga memakai batik daerah, melestarikan tarian adat</td><td>Pelestarian budaya, identitas kuat</td></tr>
+    <tr><td><strong>Pluralisme</strong></td><td>Sikap menghargai dan merayakan perbedaan sebagai kekayaan</td><td>Festival budaya antar-suku di sekolah, pertukaran pelajar antar-daerah</td><td>Integrasi nasional, kohesi sosial</td></tr>
+  </table>
+
+  <div class="box peringatan">
+    <h4>⚠️ Miskonsepsi yang Sering Terjadi</h4>
+    <ul>
+      <li><strong>"Suku = ras."</strong> — Salah. Suku berkaitan dengan budaya dan bahasa; ras berkaitan dengan ciri biologis (warna kulit, bentuk rambut). Orang Papua dan orang Jepang berbeda ras, tetapi masing-masing terdiri dari banyak suku.</li>
+      <li><strong>"Mengenal suku sendiri berarti menolak suku lain."</strong> — Salah. Mencintai budaya sendiri adalah fondasi untuk menghormati budaya orang lain — seperti pepatah Minang: <em>"Alam takambang jadi guru"</em>.</li>
+      <li><strong>"Indonesia hanya punya suku besar."</strong> — Salah. Suku-suku kecil seperti <em>Sakai</em> (Riau), <em>Baduy</em> (Banten), <em>Korowai</em> (Papua) sama pentingnya bagi mosaik kebangsaan.</li>
+      <li><strong>"Bahasa daerah menghambat bahasa Indonesia."</strong> — Salah. Penelitian menunjukkan anak bilingual (bahasa daerah + Indonesia) memiliki kemampuan kognitif lebih baik.</li>
+    </ul>
+  </div>
+
+  <h2>1.4 Landasan Hukum Perlindungan Keberagaman Suku</h2>
+  <p>Keberagaman suku di Indonesia dilindungi oleh kerangka hukum yang kuat:</p>
+  <table>
+    <tr><th>Peraturan</th><th>Pasal/Poin Penting</th><th>Substansi</th></tr>
+    <tr><td>UUD NRI 1945 Pasal 28I ayat (3)</td><td>"Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban."</td><td>Pengakuan konstitusional terhadap identitas etnis</td></tr>
+    <tr><td>UUD NRI 1945 Pasal 32</td><td>"Negara memajukan kebudayaan nasional... dengan menghormati dan memelihara nilai-nilai budaya daerah."</td><td>Pelestarian budaya daerah sebagai bagian dari kebudayaan nasional</td></tr>
+    <tr><td>UU No. 40 Tahun 2008</td><td>Tentang Penghapusan Diskriminasi Ras dan Etnis</td><td>Setiap bentuk diskriminasi berdasarkan suku diancam pidana</td></tr>
+    <tr><td>UU No. 5 Tahun 2017</td><td>Tentang Pemajuan Kebudayaan</td><td>10 Objek Pemajuan Kebudayaan (OPK), termasuk bahasa, adat, dan pengetahuan tradisional</td></tr>
+    <tr><td>UU No. 23 Tahun 2014</td><td>Tentang Pemerintahan Daerah</td><td>Otonomi daerah untuk melestarikan budaya lokal</td></tr>
+    <tr><td>Deklarasi Universal HAM (1948) Pasal 27</td><td>"Setiap orang berhak turut serta dalam kehidupan budaya masyarakat."</td><td>Hak budaya sebagai HAM universal</td></tr>
+  </table>
+  <p><strong>Catatan kritis:</strong> Meskipun regulasi sudah kuat, implementasi di lapangan masih menghadapi tantangan. Kasus diskriminasi terhadap mahasiswa Papua di Surabaya (2019) yang memicu gelombang protes di Tanah Papua menunjukkan bahwa <strong>hukum saja tidak cukup — diperlukan perubahan sikap dan pendidikan multikultural sejak dini</strong>.</p>
+
+  <h2>1.5 Praktik Nyata: Menjadi Warga Negara yang Merayakan Keberagaman Suku</h2>
+
+  <h3>Di Keluarga</h3>
+  <ul>
+    <li>Orang tua mengenalkan bahasa daerah kepada anak sebagai bahasa ibu, sebelum atau bersamaan dengan bahasa Indonesia.</li>
+    <li>Menceritakan dongeng, legenda, dan sejarah leluhur dari suku sendiri — dan juga suku lain.</li>
+    <li>Mengajak anak memasak makanan khas daerah, mengunjungi museum, atau menonton pertunjukan seni tradisional.</li>
+  </ul>
+
+  <h3>Di Sekolah</h3>
+  <ul>
+    <li>Mengadakan <em>Pekan Budaya</em> atau <em>Festival Nusantara</em> di mana setiap kelas menampilkan budaya dari suku berbeda.</li>
+    <li>Mengajarkan tarian daerah, alat musik tradisional (angklung, sasando, tifa), dan permainan tradisional (congklak, egrang).</li>
+    <li>Memasukkan literatur daerah (hikayat, pantun, gurindam) ke dalam pelajaran bahasa Indonesia.</li>
+    <li>Mengundang narasumber dari berbagai suku untuk berbagi cerita tentang budaya mereka.</li>
+    <li>Zero tolerance terhadap ejekan berbasis suku, logat, atau nama daerah.</li>
+  </ul>
+
+  <h3>Di Masyarakat &amp; Digital</h3>
+  <ul>
+    <li>Mengikuti atau mendukung festival budaya: <em>Festival Danau Sentani</em> (Papua), <em>Festival Lembah Baliem</em>, <em>Festival Pesona Bau-Bau</em> (Sultra), <em>Dieng Culture Festival</em> (Jateng).</li>
+    <li>Tidak menyebarkan konten yang menstereotipkan suku tertentu di media sosial.</li>
+    <li>Mendukung produk UMKM dari berbagai daerah: tenun ikat NTT, ulos Batak, songket Palembang, batik Pekalongan.</li>
+    <li>Meneladani tokoh lintas suku: <em>B.J. Habibie</em> (Bugis-Makassar, presiden ke-3), <em>Christine Hakim</em> (Jambi, aktris), <em>Elly Kasim</em> (Minang, penyanyi), <em>Papua Young Innovators</em> yang mengharumkan nama Indonesia di forum internasional.</li>
+  </ul>
+
+  <div class="box tips">
+    <h4>💡 Tips Praktis untuk Peserta Didik</h4>
+    <ul>
+      <li>Pelajari minimal <strong>satu frasa dalam bahasa daerah</strong> selain bahasa ibumu — misalnya "terima kasih" dalam bahasa Jawa (<em>matur nuwun</em>), Sunda (<em>hatur nuhun</em>), atau Batak (<em>mauliate</em>).</li>
+      <li>Baca satu buku atau tonton satu film tentang suku yang belum kamu kenal setiap bulan.</li>
+      <li>Jangan tertawa ketika teman berbicara dengan logat daerahnya — logat adalah <em>jejak identitas</em>, bukan bahan lelucon.</li>
+      <li>Kunjungi minimal satu <em>rumah adat</em> atau <em>museum daerah</em> setiap tahun.</li>
+      <li>Latih <em>etnosentrisme sehat</em>: bangga pada budaya sendiri, tetapi terbuka untuk belajar dari budaya lain.</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>Keberagaman suku di Indonesia adalah <strong>realitas historis, geografis, dan teologis</strong> yang tidak bisa diingkari. Lebih dari 1.340 suku bangsa dengan bahasa, adat, dan keseniannya masing-masing adalah warisan peradaban yang tak ternilai. Teori primordial, konstruktivis, dan instrumental membantu kita memahami bagaimana identitas etnis terbentuk dan berubah. Al-Qur'an (QS. Al-Hujurat: 13, Ar-Rum: 22, Al-Maidah: 48) dan Hadits menegaskan bahwa perbedaan suku adalah <em>sunnatullah</em> untuk saling mengenal, bukan untuk saling merendahkan.</p>
+  <p>Tantangan terbesar bukan pada perbedaan itu sendiri, melainkan pada <strong>etnosentrisme, stereotip, dan politisasi identitas</strong> yang dapat merobek tenun kebangsaan. Solusinya: pendidikan multikultural, penegakan UU No. 40/2008, pelestarian bahasa daerah, dan yang paling penting — <strong>sikap pribadi setiap warga negara untuk merayakan, bukan sekadar mentoleransi, perbedaan</strong>.</p>
+  <p>Sebagai generasi penerus, tugas kita adalah memastikan bahwa <em>Bhinneka Tunggal Ika</em> bukan sekadar slogan di lambang negara, melainkan <strong>napas kehidupan sehari-hari</strong> — di kelas, di warung, di media sosial, dan di bilik suara.</p>
+
+  <h2>📚 Daftar Pustaka</h2>
+  <ul>
+    <li>Al-Qur'anul Karim: QS. Al-Hujurat (49): 13; QS. Ar-Rum (30): 22; QS. Al-Maidah (5): 48.</li>
+    <li>Ahmad bin Hanbal. <em>Musnad Ahmad</em>, hadis no. 22978.</li>
+    <li>Barth, F. (1969). <em>Ethnic Groups and Boundaries: The Social Organization of Culture Difference</em>. Boston: Little, Brown.</li>
+    <li>BPS. (2020). <em>Hasil Sensus Penduduk 2020: Kewarganegaraan, Suku Bangsa, Agama, dan Bahasa Sehari-hari</em>. Jakarta: Badan Pusat Statistik.</li>
+    <li>Cohen, A. (1974). <em>Two-Dimensional Man: An Essay on the Anthropology of Power and Symbolism in Complex Society</em>. London: Routledge.</li>
+    <li>Geertz, C. (1963). <em>Old Societies and New States: The Quest for Modernity in Asia and Africa</em>. New York: Free Press.</li>
+    <li>Koentjaraningrat. (1996). <em>Pengantar Ilmu Antropologi</em>. Jakarta: Rineka Cipta.</li>
+    <li>Republik Indonesia. UUD NRI 1945 Pasal 28I, 32; UU No. 40/2008; UU No. 5/2017; UU No. 23/2014.</li>
+    <li>Shadily, H. (1981). <em>Sosiologi untuk Masyarakat Indonesia</em>. Jakarta: Bina Aksara.</li>
+    <li>Smith, A. D. (1986). <em>The Ethnic Origins of Nations</em>. Oxford: Blackwell.</li>
+    <li>UNESCO. (2023). <em>Atlas of the World's Languages in Danger</em>. Paris: UNESCO Publishing.</li>
+    <li>Weber, M. (1978). <em>Economy and Society</em> (G. Roth &amp; C. Wittich, Eds.). Berkeley: University of California Press.</li>
+    <li>AKMAL. (2026). <em>E-book PKN: Keberagaman, Lingkungan, dan Gotong Royong</em>. ABI Center Press.</li>
+  </ul>
+
+  <div class="foot-nav">
+    <a href="index.html">← Kembali ke Daftar Bab</a> |
+    <a href="1.html">Pertemuan 1: Kesetaraan Gender</a> |
+    <a href="#sub1">↑ Ke Atas</a> |
+    <a href="3.html">Pertemuan 3: Keberagaman Budaya di Indonesia →</a>
+  </div>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="uji" id="ujian">
+  <h2>📋 Uji Formatif Pertemuan 2</h2>
+  <p class="uji-sub">Keberagaman Suku di Indonesia • Bagian A: PG (10 soal × 10) • Bagian B: Essay (5 soal × 20) • Materi: konsep suku bangsa, teori etnisitas, peta suku, dalil, etnosentrisme, dan praktik pluralisme</p>
+  <p class="uji-sub" style="color:#fca5a5">⚠️ Lengkapi semua data dan jawaban sebelum mengirim! Jawaban terkirim sebagai email terformat ke penulis.</p>
+
+  <form id="formUji" novalidate>
+    <!-- DATA PESERTA -->
+    <div class="panel">
+      <h3>📋 Data Peserta</h3>
+      <div class="grid2">
+        <div class="field"><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+        <div class="field"><label>* NIS / NIM</label><input type="text" id="dNim" placeholder="Nomor induk sekolah/mahasiswa"></div>
+        <div class="field"><label>* Kelas / Asrama</label><input type="text" id="dKelas" placeholder="Contoh: X-2 / Asrama Putri"></div>
+        <div class="field"><label>* Asal Sekolah / Instansi</label><input type="text" id="dAsal" placeholder="Nama sekolah / kampus / lembaga"></div>
+        <div class="field"><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+        <div class="field"><label>Semester</label>
+          <select id="dSem"><option value="">Pilih Semester</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAGIAN A -->
+    <div class="panel">
+      <h3>📋 Bagian A — Pilihan Ganda</h3>
+      <div id="pgContainer"></div>
+    </div>
+
+    <!-- BAGIAN B -->
+    <div class="panel">
+      <h3>✍️ Bagian B — Essay</h3>
+      <div class="warn">⚠️ Isi semua 5 soal essay dengan jawaban Anda sendiri!</div>
+      <div id="essayContainer"></div>
+    </div>
+
+    <!-- HASIL -->
+    <div id="hasil">
+      <div class="score" id="skorPG">0</div>
+      <div class="detail" id="detailSkor">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+      <div id="kirimStatus"></div>
+    </div>
+
+    <!-- TOMBOL -->
+    <div class="uji-btns">
+      <button type="button" class="btn btn-gold" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" onclick="unduhPDF('lengkap')">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-green" onclick="unduhPDF('skor')">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-outline" style="border-color:#fff;color:#fff;background:transparent" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+      <button type="button" class="btn btn-gray" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+    <p style="text-align:center;font-size:.78rem;color:#94a3b8;margin-top:14px">Pengiriman memakai formSubmit.co. Pada pengiriman pertama, buka email <b>sulaimanakmal360@gmail.com</b> dan klik tautan aktivasi dari formSubmit agar semua respon masuk otomatis.</p>
+  </form>
+</section>
+
+<footer>
+  © 2026 AKMAL — ABI Center | 📧 <a href="mailto:sulaimanakmal360@gmail.com">sulaimanakmal360@gmail.com</a><br>
+  <a href="index.html">Beranda</a> • <a href="1.html">Pertemuan 1</a> • <a href="3.html">Pertemuan 3</a> • <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a>
+</footer>
+
+<script>
+/* ================= DATA SOAL ================= */
+const SOAL_PG = [
+ {q:"Menurut BPS (2020), jumlah suku bangsa di Indonesia adalah lebih dari...",
+  o:["300 suku","500 suku","700 suku","1.340 suku"], a:3},
+ {q:"Tokoh yang menyatakan bahwa 'batas etnis (ethnic boundary)' lebih penting daripada isi budaya dalam pembentukan identitas etnis adalah...",
+  o:["Max Weber","Fredrik Barth","Anthony D. Smith","Clifford Geertz"], a:1},
+ {q:"QS. Al-Hujurat (49): 13 menyatakan bahwa Allah menjadikan manusia berbangsa-bangsa dan bersuku-suku agar...",
+  o:["Saling bersaing","Saling mengenal (ta'aruf)","Saling menguasai","Saling memisahkan"], a:1},
+ {q:"Sikap menilai budaya orang lain dengan menggunakan ukuran budaya sendiri, disertai anggapan budayanya lebih unggul, disebut...",
+  o:["Pluralisme","Etnosentrisme","Asimilasi","Akulturasi"], a:1},
+ {q:"Sistem kekerabatan matrilineal (garis keturunan ibu) di Indonesia dianut oleh suku...",
+  o:["Batak","Jawa","Minangkabau","Bugis"], a:2},
+ {q:"Undang-undang yang secara khusus mengatur penghapusan diskriminasi ras dan etnis di Indonesia adalah...",
+  o:["UU No. 39 Tahun 1999","UU No. 40 Tahun 2008","UU No. 5 Tahun 2017","UU No. 23 Tahun 2014"], a:1},
+ {q:"Menurut teori konstruktivis (Barth, 1969), identitas etnis terbentuk terutama melalui...",
+  o:["Faktor biologis yang diturunkan","Konstruksi sosial melalui interaksi 'kami' vs 'mereka'","Kebijakan pemerintah semata","Faktor ekonomi belaka"], a:1},
+ {q:"Rumah adat 'Rumah Gadang' dengan atap bergonjong adalah ciri khas suku...",
+  o:["Batak","Sunda","Minangkabau","Bali"], a:2},
+ {q:"Hadits yang menyatakan 'Orang Arab tidak lebih unggul dari non-Arab... kecuali karena takwa dan amal saleh' diriwayatkan oleh...",
+  o:["HR. Bukhari","HR. Muslim","HR. Ahmad","HR. Abu Dawud"], a:2},
+ {q:"Berikut yang merupakan contoh sikap PLURALISME terhadap keberagaman suku adalah...",
+  o:["Hanya bergaul dengan sesama suku","Mengadakan festival budaya antar-suku di sekolah","Menganggap budaya sendiri paling benar","Mengabaikan budaya daerah"], a:1}
+];
+const SOAL_ESSAY = [
+ "Jelaskan perbedaan pandangan teori primordial, konstruktivis, dan instrumental tentang pembentukan identitas etnis! Berikan satu contoh konkret masing-masing dalam konteks Indonesia!",
+ "Analisislah QS. Al-Hujurat (49): 13 dan QS. Ar-Rum (30): 22! Bagaimana kedua ayat tersebut menjadi landasan teologis bagi sikap kita terhadap keberagaman suku di Indonesia?",
+ "Uraikan perbedaan antara etnosentrisme, stereotip etnis, prasangka, dan diskriminasi etnis! Berikan satu contoh nyata masing-masing yang pernah Anda saksikan atau alami!",
+ "Pilih satu suku di Indonesia yang belum Anda kenal dengan baik! Deskripsikan bahasa, adat khas, rumah adat, dan makanan khasnya berdasarkan hasil pencarian Anda!",
+ "Rancang tiga program konkret yang dapat dilakukan di sekolah Anda untuk merayakan (bukan sekadar mentoleransi) keberagaman suku! Jelaskan mengapa program tersebut efektif!"
+];
+const EMAIL = "sulaimanakmal360@gmail.com";
+let skorPG = 0, sudahKirim = false;
+
+/* ================= RENDER SOAL ================= */
+const pgC = document.getElementById("pgContainer");
+SOAL_PG.forEach((s,i)=>{
+  let html = `<div class="q"><div class="qt">${i+1}. ${s.q}</div>`;
+  ["a","b","c","d"].forEach((L,j)=>{
+    html += `<label><input type="radio" name="pg${i}" value="${j}"> ${L}. ${s.o[j]}</label>`;
+  });
+  html += `</div>`;
+  pgC.insertAdjacentHTML("beforeend", html);
+});
+const esC = document.getElementById("essayContainer");
+SOAL_ESSAY.forEach((q,i)=>{
+  esC.insertAdjacentHTML("beforeend",
+   `<div class="q"><div class="qt">${i+1}. ${q}</div><textarea id="es${i}" placeholder="Tulis jawaban Anda di sini..."></textarea></div>`);
+});
+
+/* ================= VALIDASI & SKOR ================= */
+function getData(){
+  return {
+    nama: v("dNama"), nim: v("dNim"), kelas: v("dKelas"),
+    asal: v("dAsal"), tanggal: v("dTanggal"), sem: v("dSem")
+  };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+function hitungSkor(){
+  skorPG = 0;
+  SOAL_PG.forEach((s,i)=>{
+    const r = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(r && +r.value === s.a) skorPG += 10;
+  });
+  return skorPG;
+}
+function validasi(){
+  const d = getData();
+  if(!d.nama || !d.nim || !d.kelas || !d.asal){ alert("⚠️ Lengkapi Data Peserta (Nama, NIS/NIM, Kelas, Asal Sekolah) terlebih dahulu!"); return false; }
+  for(let i=0;i<10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)){ alert(`⚠️ Soal PG nomor ${i+1} belum dijawab!`); return false; } }
+  for(let i=0;i<5;i++){ if(v("es"+i).length < 5){ alert(`⚠️ Essay nomor ${i+1} belum dijawab!`); return false; } }
+  return true;
+}
+function tampilkanHasil(){
+  hitungSkor();
+  document.getElementById("skorPG").textContent = skorPG;
+  document.getElementById("detailSkor").textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): menunggu penilaian guru | Predikat: ${skorPG>=80?"SANGAT BAIK":skorPG>=70?"BAIK":skorPG>=60?"CUKUP":"PERLU REMEDIAL"}`;
+  document.getElementById("hasil").style.display = "block";
+  document.getElementById("hasil").scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+/* ================= KIRIM EMAIL (formSubmit.co) ================= */
+function payloadEmail(tipe){
+  const d = getData();
+  let pgJawab = "";
+  SOAL_PG.forEach((s,i)=>{
+    const r = document.querySelector(`input[name="pg${i}"]:checked`);
+    const huruf = ["a","b","c","d"][+r.value];
+    pgJawab += `${i+1}. ${huruf} (${s.o[+r.value]}) | Benar: ${["a","b","c","d"][s.a]} ${r.value==s.a?"✔":"✘"}\n`;
+  });
+  const obj = {
+    _subject: tipe==="dosen" ? `📊 Skor Uji Formatif Pertemuan 2 (PKN) — ${d.nama}` : `✉️ Jawaban Uji Formatif Pertemuan 2 — E-book PKN — ${d.nama}`,
+    _template: "table", _captcha: "false",
+    "Nama": d.nama, "NIS/NIM": d.nim, "Kelas/Asrama": d.kelas, "Asal Sekolah/Instansi": d.asal,
+    "Tanggal Ujian": d.tanggal || "-", "Semester": d.sem || "-",
+    "Nilai PG (100)": skorPG,
+    "Jawaban PG": pgJawab,
+    "Essay 1": v("es0"), "Essay 2": v("es1"), "Essay 3": v("es2"), "Essay 4": v("es3"), "Essay 5": v("es4"),
+    "Sumber": "E-book PKN — Pertemuan 2: Keberagaman Suku di Indonesia (AKMAL, ABI Center)"
+  };
+  if(tipe==="dosen"){ delete obj["Jawaban PG"]; }
+  return obj;
+}
+async function kirimKeEmail(tipe){
+  const status = document.getElementById("kirimStatus");
+  status.textContent = "⏳ Mengirim...";
+  try{
+    const fd = new FormData();
+    const p = payloadEmail(tipe);
+    Object.entries(p).forEach(([k,val])=> fd.append(k,val));
+    const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:"POST",body:fd});
+    const json = await res.json();
+    if(json.success === "true" || json.success === true){
+      status.innerHTML = "✅ Jawaban berhasil dikirim ke email penulis (sulaimanakmal360@gmail.com).";
+      status.style.color = "#16a34a";
+    } else { throw new Error(); }
+  }catch(e){
+    status.innerHTML = "❌ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol kirim lagi. (Catatan: aktivasi awal formSubmit perlu dilakukan via email penulis.)";
+    status.style.color = "#dc2626";
+  }
+}
+function kirimJawaban(){
+  if(!validasi()) return;
+  tampilkanHasil();
+  sudahKirim = true;
+  kirimKeEmail("ujian");
+}
+function kirimEmailDosen(){
+  if(!sudahKirim){ alert("⚠️ Klik 'KIRIM JAWABAN & LIHAT HASIL' terlebih dahulu!"); return; }
+  kirimKeEmail("dosen");
+}
+
+/* ================= PDF ================= */
+function unduhPDF(mode){
+  if(!validasi()){ return; }
+  tampilkanHasil();
+  const d = getData();
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({unit:"mm",format:"a4"});
+  let y = 15;
+  const W = 190, M = 10;
+  function line(txt, size=10, style="normal", gap=5){
+    doc.setFont("helvetica", style); doc.setFontSize(size);
+    const rows = doc.splitTextToSize(txt, W);
+    rows.forEach(r=>{ if(y>280){doc.addPage(); y=15;} doc.text(r, M, y); y+=size*0.45; });
+    y += gap;
+  }
+  line("UJI FORMATIF — E-BOOK PKN",14,"bold",1);
+  line("Pertemuan 2: Keberagaman Suku di Indonesia — AKMAL (ABI Center)",10,"italic",6);
+  line(`Nama: ${d.nama}   |   NIS/NIM: ${d.nim}   |   Kelas/Asrama: ${d.kelas}`,10,"normal",1);
+  line(`Asal: ${d.asal}   |   Tanggal: ${d.tanggal||"-"}   |   Semester: ${d.sem||"-"}`,10,"normal",4);
+  line(`NILAI BAGIAN A (PG): ${skorPG} / 100`,12,"bold",2);
+  line("BAGIAN B (Essay): menunggu penilaian guru.",10,"italic",6);
+  if(mode==="lengkap"){
+    line("JAWABAN PILIHAN GANDA",11,"bold",2);
+    SOAL_PG.forEach((s,i)=>{
+      const r = document.querySelector(`input[name="pg${i}"]:checked`);
+      const huruf = ["a","b","c","d"][+r.value];
+      line(`${i+1}. Jawaban: ${huruf}. ${s.o[+r.value]}  [Kunci: ${["a","b","c","d"][s.a]}] ${r.value==s.a?"(BENAR)":"(SALAH)"}`,9,"normal",1);
+    });
+    y+=4; line("JAWABAN ESSAY",11,"bold",2);
+    SOAL_ESSAY.forEach((q,i)=>{
+      line(`${i+1}. ${q}`,9,"bold",1);
+      line(`Jawaban: ${v("es"+i)}`,9,"normal",3);
+    });
+    doc.save(`Uji-Formatif-Pertemuan2-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+  } else {
+    line("REKAP SKOR",11,"bold",2);
+    line(`Skor PG: ${skorPG}/100 | Predikat: ${skorPG>=80?"SANGAT BAIK":skorPG>=70?"BAIK":skorPG>=60?"CUKUP":"PERLU REMEDIAL"}`,10,"normal",2);
+    doc.save(`Skor-Pertemuan2-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+  }
+}
+
+/* ================= RESET ================= */
+function mulaiUlang(){
+  if(!confirm("Mulai ulang ujian? Semua jawaban dan skor akan dihapus.")) return;
+  document.querySelectorAll('input[type="radio"]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ["dNama","dNim","dKelas","dAsal","dTanggal","dSem"].forEach(id=>document.getElementById(id).value="");
+  skorPG = 0; sudahKirim = false;
+  document.getElementById("hasil").style.display = "none";
+  document.getElementById("kirimStatus").textContent = "";
+  window.scrollTo({top:document.getElementById("ujian").offsetTop-70,behavior:"smooth"});
+}
+</script>
+</body>
+</html>

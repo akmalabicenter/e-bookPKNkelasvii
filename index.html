@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-book PKN — Keberagaman, Lingkungan, dan Gotong Royong | AKMAL (ABI Center)</title>
+<meta name="description" content="E-book PKN oleh AKMAL (ABI Center): 3 Bab, 15 Pertemuan — dari keberagaman, cinta lingkungan & budaya lokal, hingga aksi nyata gotong royong.">
+<style>
+  :root{
+    --primary:#b71c1c; --primary-dark:#7f0000; --dark:#1f2430;
+    --accent:#f6a821; --bg:#faf7f2; --card:#ffffff; --text:#333; --muted:#6b7280;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  a{text-decoration:none}
+  img{max-width:100%;display:block}
+
+  /* ===== NAVBAR ===== */
+  nav{position:sticky;top:0;z-index:100;background:var(--dark);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+  nav .logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+  nav .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#e5e7eb;font-size:.92rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:var(--accent)}
+
+  /* ===== HERO ===== */
+  .hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary) 55%,#d32f2f);color:#fff;padding:70px 6%;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+  .hero h1{font-size:2.6rem;line-height:1.2;margin-bottom:14px}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero .sub{font-size:1.05rem;opacity:.92;margin-bottom:10px}
+  .hero .author{font-weight:700;margin:18px 0 26px;font-size:1.05rem}
+  .btn{display:inline-block;padding:14px 26px;border-radius:50px;font-weight:700;transition:.25s;margin:6px 10px 6px 0}
+  .btn-gold{background:var(--accent);color:var(--dark)}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:#fff;color:var(--primary)}
+  .cover-box{justify-self:center}
+  .cover-box img{width:320px;border-radius:14px;box-shadow:0 25px 60px rgba(0,0,0,.45);border:6px solid #fff}
+
+  /* ===== SECTIONS ===== */
+  section{padding:70px 6%}
+  .section-title{text-align:center;margin-bottom:14px;font-size:1.9rem;color:var(--primary-dark)}
+  .section-sub{text-align:center;color:var(--muted);max-width:760px;margin:0 auto 45px}
+
+  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start;max-width:1100px;margin:0 auto}
+  .about-text p{margin-bottom:14px}
+  .detail-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+  .detail-table td{padding:11px 15px;border-bottom:1px solid #eee;font-size:.92rem}
+  .detail-table td:first-child{font-weight:700;width:40%;background:#fdf3e7;color:var(--primary-dark)}
+
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;max-width:1100px;margin:45px auto 0}
+  .feature{background:var(--card);padding:26px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.07);border-top:4px solid var(--accent)}
+  .feature .ico{font-size:1.9rem}
+  .feature h3{margin:10px 0 6px;font-size:1.05rem;color:var(--dark)}
+  .feature p{font-size:.9rem;color:var(--muted)}
+
+  /* ===== AUTHOR ===== */
+  .author-wrap{background:var(--dark);color:#fff;border-radius:20px;max-width:1000px;margin:0 auto;padding:45px;display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center}
+  .author-wrap img{width:220px;height:220px;object-fit:cover;border-radius:50%;border:5px solid var(--accent)}
+  .author-wrap h3{font-size:1.6rem;margin-bottom:4px}
+  .author-wrap .role{color:var(--accent);font-weight:600;margin-bottom:14px}
+  .author-wrap p{font-size:.95rem;opacity:.9;margin-bottom:10px}
+  .author-wrap .contact{font-size:.9rem;opacity:.8}
+
+  /* ===== TOC ===== */
+  .toc-chapter{max-width:1100px;margin:0 auto 30px}
+  .toc-chapter h3{background:linear-gradient(90deg,var(--primary),#d32f2f);color:#fff;padding:13px 20px;border-radius:10px;font-size:1.05rem}
+  .toc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
+  .toc-item{background:var(--card);border-radius:12px;padding:18px 20px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-left:5px solid var(--accent);transition:.25s;display:block}
+  .toc-item:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(183,28,28,.18);border-left-color:var(--primary)}
+  .badge{display:inline-block;background:#fdecea;color:var(--primary);font-size:.72rem;font-weight:800;padding:3px 12px;border-radius:20px;margin-bottom:8px;letter-spacing:.4px}
+  .toc-title{display:block;font-weight:700;color:var(--dark);margin-bottom:5px}
+  .toc-desc{font-size:.83rem;color:var(--muted)}
+  .toc-divider{max-width:1100px;margin:26px auto;text-align:center}
+  .toc-divider a{display:inline-block;background:var(--dark);color:var(--accent);font-weight:800;padding:15px 34px;border-radius:50px;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:.25s}
+  .toc-divider a:hover{transform:scale(1.05)}
+
+  /* ===== RESPONS & TESTI ===== */
+  .respon-box{background:linear-gradient(135deg,#fff8ec,#fdecea);border:2px dashed var(--primary);border-radius:18px;max-width:820px;margin:0 auto;text-align:center;padding:45px 30px}
+  .respon-box h3{color:var(--primary-dark);margin-bottom:10px;font-size:1.4rem}
+  .respon-box p{color:var(--muted);margin-bottom:22px}
+  .btn-red{background:var(--primary);color:#fff}
+  .btn-red:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1100px;margin:0 auto}
+  .testi{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.07)}
+  .testi p{font-style:italic;font-size:.93rem;margin-bottom:16px}
+  .testi .who{font-weight:700;color:var(--primary-dark)}
+  .testi .who small{display:block;font-weight:400;color:var(--muted)}
+
+  /* ===== CTA & FOOTER ===== */
+  .cta{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;text-align:center;border-radius:22px;max-width:1100px;margin:0 auto;padding:55px 30px}
+  .cta h2{font-size:1.9rem;margin-bottom:12px}
+  .cta p{opacity:.92;margin-bottom:26px}
+  footer{background:var(--dark);color:#cbd5e1;text-align:center;padding:38px 6%;margin-top:70px;font-size:.9rem}
+  footer a{color:var(--accent)}
+  footer .quote{font-style:italic;margin-top:14px;color:#94a3b8}
+
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr;text-align:center}
+    .about-grid,.author-wrap{grid-template-columns:1fr;text-align:center}
+    .author-wrap img{margin:0 auto}
+    nav ul{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <div class="logo">📘 E-book <span>PKN</span> — AKMAL</div>
+  <ul>
+    <li><a href="#about">Tentang Buku</a></li>
+    <li><a href="#author">Penulis</a></li>
+    <li><a href="#toc">Daftar Isi</a></li>
+    <li><a href="#respon">Respon Pembaca</a></li>
+    <li><a href="#testi">Testimoni</a></li>
+    <li><a href="#cta">Pesan Sekarang</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div>
+    <h1>E-book <em>PKN</em><br>Pendidikan Kewarganegaraan</h1>
+    <p class="sub">Keberagaman, Lingkungan, dan Gotong Royong — dari Kelas ke Aksi Nyata</p>
+    <p class="sub">Panduan 3 Bab &amp; 15 Pertemuan yang menanamkan nilai Pancasila, cinta tanah air, dan karakter warga negara yang kolaboratif.</p>
+    <p class="author">Oleh: <strong>AKMAL</strong> — ABI Center</p>
+    <a class="btn btn-gold" href="#cta">📖 Pesan / Unduh Sekarang</a>
+    <a class="btn btn-outline" href="#toc">Baca Daftar Isi</a>
+  </div>
+  <div class="cover-box">
+    <!-- SAMBUTAN GAMBAR COVER: file "cover-buku.png" (lihat script di bawah) -->
+    <img id="img-cover" src="cover-buku.png" alt="Cover Buku E-book PKN"
+         onerror="this.onerror=null;this.src='https://placehold.co/520x700/b71c1c/ffffff?text=Cover+Buku+PKN';">
+  </div>
+</header>
+
+<!-- ================= TENTANG BUKU ================= -->
+<section id="about">
+  <h2 class="section-title">Tentang Buku</h2>
+  <p class="section-sub">Mengapa Buku Ini Penting?</p>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Buku ini hadir sebagai jawaban atas kebutuhan pembelajaran <strong>Pendidikan Kewarganegaraan (PKN)</strong> yang kontekstual dan bermakna. Disusun secara sistematis dalam <strong>3 Bab dan 15 Pertemuan</strong>, buku ini memandu pembaca memahami keberagaman bangsa Indonesia, mencintai lingkungan dan budaya lokal, hingga berani melakukan <strong>aksi nyata gotong royong</strong> di sekolah dan masyarakat.</p>
+      <p>Ditulis oleh <strong>AKMAL</strong> dari <strong>ABI Center</strong>, buku ini memadukan nilai-nilai Pancasila, semangat <em>Bhinneka Tunggal Ika</em>, dan pendekatan pembelajaran berbasis proyek (Projek Penguatan Profil Pelajar Pancasila) dalam bahasa yang mudah dipahami peserta didik maupun guru.</p>
+      <p>Jadikan buku ini referensi di kelas, bahan ajar mandiri, maupun panduan proyek kewarganegaraan untuk membentuk generasi yang toleran, peduli, dan berkarakter.</p>
+    </div>
+    <table class="detail-table">
+      <tr><td>Judul</td><td>E-book PKN: Keberagaman, Lingkungan, dan Gotong Royong</td></tr>
+      <tr><td>Penulis</td><td>AKMAL</td></tr>
+      <tr><td>Homebase</td><td>ABI Center</td></tr>
+      <tr><td>Email</td><td><a href="mailto:sulaimanakmal360@gmail.com">sulaimanakmal360@gmail.com</a></td></tr>
+      <tr><td>Penerbit</td><td>ABI Center Press</td></tr>
+      <tr><td>Tahun Terbit</td><td>2026</td></tr>
+      <tr><td>Format</td><td>Digital (E-Book)</td></tr>
+      <tr><td>Jumlah Bab</td><td>3 Bab Komprehensif</td></tr>
+      <tr><td>Jumlah Pertemuan</td><td>15 Pertemuan (termasuk UTS &amp; UAS)</td></tr>
+    </table>
+  </div>
+
+  <div class="features">
+    <div class="feature"><div class="ico">📚</div><h3>15 Pertemuan Terstruktur</h3><p>Alur belajar sistematis dari memahami keberagaman hingga aksi nyata gotong royong.</p></div>
+    <div class="feature"><div class="ico">🧭</div><h3>Nilai &amp; Karakter</h3><p>Setiap pertemuan menanamkan nilai Pancasila, toleransi, dan cinta tanah air.</p></div>
+    <div class="feature"><div class="ico">🎯</div><h3>Proyek &amp; Aksi Nyata</h3><p>Panduan merancang dan melaksanakan proyek gotong royong di lingkungan sekolah.</p></div>
+    <div class="feature"><div class="ico">📝</div><h3>Evaluasi UTS &amp; UAS</h3><p>Ujian tengah dan akhir semester untuk mengukur pemahaman dan refleksi sikap.</p></div>
+  </div>
+</section>
+
+<!-- ================= PENULIS ================= -->
+<section id="author">
+  <h2 class="section-title">Tentang Penulis</h2>
+  <p class="section-sub">&nbsp;</p>
+  <div class="author-wrap">
+    <!-- FOTO PENULIS: file "photo-penulis.jpg" (lihat script di bawah) -->
+    <img id="img-penulis" src="photo-penulis.jpg" alt="Foto Penulis AKMAL"
+         onerror="this.onerror=null;this.src='https://placehold.co/300x300/1f2430/ffffff?text=Foto+Penulis';">
+    <div>
+      <h3>AKMAL</h3>
+      <div class="role">Penulis &amp; Praktisi Pendidikan Kewarganegaraan</div>
+      <p>Berbasis di <strong>ABI Center</strong>, AKMAL mendedikasikan diri untuk mengembangkan pembelajaran PKN yang hidup, kontekstual, dan berpihak pada pembentukan karakter peserta didik.</p>
+      <p>Buku ini merupakan kristalisasi pengalaman mengajar, pelatihan, dan pendampingan proyek kewarganegaraan — menghadirkan materi keberagaman, lingkungan, budaya lokal, dan gotong royong dalam satu panduan utuh 15 pertemuan.</p>
+      <p class="contact">📧 <a href="mailto:sulaimanakmal360@gmail.com" style="color:var(--accent)">sulaimanakmal360@gmail.com</a> &nbsp;|&nbsp; 🏛️ Institusi: ABI Center</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAFTAR ISI ================= -->
+<section id="toc">
+  <h2 class="section-title">Daftar Isi</h2>
+  <p class="section-sub">3 Bab • 15 Pertemuan — klik untuk membaca tiap pertemuan (membuka di tab baru)</p>
+
+  <div class="toc-chapter">
+    <h3>📘 Bab 1 — Keberagaman dalam Bingkai Bhinneka Tunggal Ika</h3>
+    <div class="toc-grid">
+      <a class="toc-item" href="1.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 1</span><span class="toc-title">Keberagaman dan Kesetaraan Gender</span><span class="toc-desc">Memahami makna gender, kesetaraan hak, dan sikap saling menghormati di keluarga, sekolah, dan masyarakat.</span></a>
+      <a class="toc-item" href="2.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 2</span><span class="toc-title">Keberagaman Suku di Indonesia</span><span class="toc-desc">Keanekaragaman suku bangsa dan peran identitas suku dalam memperkaya budaya nasional.</span></a>
+      <a class="toc-item" href="3.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 3</span><span class="toc-title">Keberagaman Budaya di Indonesia</span><span class="toc-desc">Bahasa daerah, adat istiadat, rumah adat, dan pakaian tradisional sebagai pemersatu bangsa.</span></a>
+      <a class="toc-item" href="4.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 4</span><span class="toc-title">Keberagaman Agama dan Kepercayaan</span><span class="toc-desc">Kebebasan beragama, toleransi antarumat, dan penghormatan hak konstitusional warga negara.</span></a>
+      <a class="toc-item" href="5.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 5</span><span class="toc-title">Keberagaman Ras &amp; Antargolongan</span><span class="toc-desc">Menjaga nilai kebinekaan dan mencegah diskriminasi dalam kehidupan bermasyarakat.</span></a>
+    </div>
+  </div>
+
+  <div class="toc-chapter">
+    <h3>🌿 Bab 2 — Cinta Lingkungan dan Budaya Lokal</h3>
+    <div class="toc-grid">
+      <a class="toc-item" href="6.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 6</span><span class="toc-title">Mengenal Lingkungan Sekitar</span><span class="toc-desc">Aspek fisik, flora–fauna, dan kehidupan sosial lingkungan sebagai ruang hidup warga negara.</span></a>
+      <a class="toc-item" href="7.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 7</span><span class="toc-title">Menghargai Budaya Lokal</span><span class="toc-desc">Situs bersejarah, tradisi, kesenian, dan permainan tradisional yang wajib dilestarikan.</span></a>
+    </div>
+  </div>
+
+  <div class="toc-divider">
+    <a href="8.html" target="_blank" rel="noopener">📝 Pertemuan 8 — Ujian Tengah Semester (UTS)</a>
+  </div>
+
+  <div class="toc-chapter">
+    <h3>🤝 Bab 3 — Gotong Royong: Aksi Nyata Warga Negara</h3>
+    <div class="toc-grid">
+      <a class="toc-item" href="9.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 9</span><span class="toc-title">Pengertian dan Contoh Kerja Sama &amp; Gotong Royong</span><span class="toc-desc">Definisi, hakikat, dan contoh nyata gotong royong dalam kehidupan sehari-hari.</span></a>
+      <a class="toc-item" href="10.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 10</span><span class="toc-title">Merancang Proyek Gotong Royong</span><span class="toc-desc">Langkah perencanaan: identifikasi masalah, tujuan, dan pembagian peran tim.</span></a>
+      <a class="toc-item" href="11.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 11</span><span class="toc-title">Nilai Penting Bekerja Sama &amp; Bergotong Royong</span><span class="toc-desc">Persatuan, kepedulian, tanggung jawab, dan keikhlasan sebagai fondasi kerja sama.</span></a>
+      <a class="toc-item" href="12.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 12</span><span class="toc-title">Landasan Karakter Kerja Sama</span><span class="toc-desc">Integritas, empati, dan musyawarah sebagai karakter warga negara kolaboratif.</span></a>
+      <a class="toc-item" href="13.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 13</span><span class="toc-title">Penerapan Gotong Royong dalam Kehidupan</span><span class="toc-desc">Implementasi di rumah, sekolah, tempat ibadah, dan masyarakat luas.</span></a>
+      <a class="toc-item" href="14.html" target="_blank" rel="noopener"><span class="badge">Pertemuan 14</span><span class="toc-title">Proyek Kewarganegaraan: Aksi Nyata di Sekolah</span><span class="toc-desc">Pelaksanaan proyek gotong royong sebagai pembelajaran bermakna (P5).</span></a>
+    </div>
+  </div>
+
+  <div class="toc-divider">
+    <a href="15.html" target="_blank" rel="noopener">🎓 Pertemuan 15 — Ujian Akhir Semester (UAS)</a>
+  </div>
+</section>
+
+<!-- ================= RESPON PEMBACA ================= -->
+<section id="respon">
+  <div class="respon-box">
+    <h3>💬 Respon Pembaca</h3>
+    <p>Sampaikan kesan, kritik, saran, atau pertanyaan Anda setelah membaca buku ini. Respon akan langsung terkirim sebagai email kepada penulis.</p>
+    <a class="btn btn-red" href="respon-pembaca.html" target="_blank" rel="noopener">✍️ Tulis Respon Pembaca</a>
+  </div>
+</section>
+
+<!-- ================= TESTIMONI ================= -->
+<section id="testi">
+  <h2 class="section-title">Apa Kata Mereka?</h2>
+  <p class="section-sub">&nbsp;</p>
+  <div class="testi-grid">
+    <div class="testi"><p>“Struktur 15 pertemuannya sangat membantu saya menyusun RPP dan modul ajar PKN. Alurnya jelas: dari memahami keberagaman sampai aksi nyata gotong royong.”</p><div class="who">Ibu Sari M.<small>Guru PKN, SMP</small></div></div>
+    <div class="testi"><p>“Bagian proyek gotong royong di sekolah langsung kami praktikkan! Siswa jadi lebih peka terhadap lingkungan dan kompak bekerja sama.”</p><div class="who">Pak Hendra<small>Kepala Sekolah</small></div></div>
+    <div class="testi"><p>“Bahasanya mudah dipahami. Bab tentang budaya lokal dan permainan tradisional membuat saya bangga jadi anak Indonesia.”</p><div class="who">Rizky A.<small>Pelajar SMA</small></div></div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section id="cta">
+  <div class="cta">
+    <h2>📩 Dapatkan E-book Ini Sekarang!</h2>
+    <p>Pesan e-book <strong>"E-book PKN"</strong> dan mulai perjalanan membangun karakter warga negara yang toleran, peduli, dan bergotong royong.</p>
+    <a class="btn btn-gold" href="mailto:sulaimanakmal360@gmail.com?subject=Pemesanan%20E-book%20PKN%20oleh%20AKMAL">🛒 Pesan via Email</a>
+    <p style="font-size:.85rem;margin-top:18px">Format digital (E-Book). Untuk informasi harga dan pengiriman, hubungi: sulaimanakmal360@gmail.com</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  © 2026 AKMAL — ABI Center<br>
+  📧 <a href="mailto:sulaimanakmal360@gmail.com">sulaimanakmal360@gmail.com</a> |
+  <a href="#toc">Daftar Isi</a> | <a href="#respon">Respon Pembaca</a>
+  <p class="quote">"Negara kuat bukan karena temboknya, tetapi karena warganya bergotong royong."</p>
+</footer>
+
+<!-- ============================================================
+     SCRIPT GANTI GAMBAR (COVER & FOTO PENULIS)
+     Cara kerja:
+     1. Cukup letakkan file "cover-buku.png" dan "photo-penulis.jpg"
+        di folder yang sama dengan index.html ini — gambar otomatis tampil.
+     2. Ingin mengganti? Tinggal timpa file gambarnya (nama tetap sama),
+        ATAU ubah nama file pada objek GAMBAR di bawah.
+     ============================================================ -->
+<script>
+  const GAMBAR = {
+    cover:   "cover-buku.png",     // <-- nama file sampul buku
+    penulis: "photo-penulis.jpg"   // <-- nama file foto penulis
+  };
+  window.addEventListener("DOMContentLoaded", function () {
+    const imgCover   = document.getElementById("img-cover");
+    const imgPenulis = document.getElementById("img-penulis");
+    if (imgCover)   imgCover.src   = GAMBAR.cover;
+    if (imgPenulis) imgPenulis.src = GAMBAR.penulis;
+  });
+</script>
+
+</body>
+</html>

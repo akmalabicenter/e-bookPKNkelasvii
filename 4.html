@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4 — Keberagaman Agama dan Kepercayaan | E-book PKN AKMAL</title>
+<meta name="description" content="Pertemuan 4 E-book PKN: Keberagaman Agama dan Kepercayaan — teori sosiologi agama, 6 agama resmi & aliran kepercayaan, dalil Al-Qur'an & Hadits tentang toleransi, landasan hukum, dan praktik kerukunan.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+  :root{--primary:#b71c1c;--primary-dark:#7f0000;--dark:#1f2430;--accent:#f6a821;--bg:#faf7f2;--card:#fff;--text:#333;--muted:#6b7280}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:var(--primary);text-decoration:none}
+  nav{position:sticky;top:0;z-index:100;background:var(--dark);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;flex-wrap:wrap;gap:10px}
+  nav .logo{font-weight:800}
+  nav .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#e5e7eb;font-size:.9rem;font-weight:600}
+  nav ul a:hover{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 5%}
+  header.hero{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;padding:60px 5% 40px;text-align:center}
+  header.hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);padding:4px 16px;border-radius:20px;font-size:.8rem;letter-spacing:1px;margin-bottom:14px}
+  header.hero h1{font-size:2rem;margin-bottom:10px}
+  header.hero p{opacity:.92;max-width:680px;margin:0 auto}
+  .hero-btns{text-align:center;margin:26px 5% 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:50px;font-weight:700;font-size:.9rem;transition:.25s;border:none;cursor:pointer}
+  .btn-gold{background:var(--accent);color:var(--dark)}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.3)}
+  .btn-outline{border:2px solid var(--primary);color:var(--primary);background:#fff}
+  .btn-outline:hover{background:var(--primary);color:#fff}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{background:#000}
+  .btn-green{background:#16a34a;color:#fff}
+  .btn-green:hover{background:#15803d}
+  .btn-blue{background:#2563eb;color:#fff}
+  .btn-blue:hover{background:#1d4ed8}
+  .btn-gray{background:#64748b;color:#fff}
+  .btn-gray:hover{background:#475569}
+  section.bab{background:var(--card);border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.07);padding:40px;margin:30px auto;max-width:960px}
+  section.bab h2{color:var(--primary-dark);font-size:1.5rem;margin:26px 0 12px;border-left:6px solid var(--accent);padding-left:14px}
+  section.bab h2:first-child{margin-top:0}
+  section.bab h3{color:var(--primary);font-size:1.15rem;margin:22px 0 10px}
+  section.bab p{margin-bottom:14px;text-align:justify}
+  section.bab ul,section.bab ol{margin:0 0 14px 26px}
+  section.bab li{margin-bottom:7px}
+  .video-box{background:#0f172a;color:#fff;border-radius:14px;padding:28px;text-align:center;margin:26px 0}
+  .video-box .play{font-size:2.4rem}
+  .video-box p{color:#cbd5e1;font-size:.9rem;text-align:center}
+  .box{border-radius:12px;padding:22px 24px;margin:22px 0;border-left:6px solid}
+  .box h4{margin-bottom:8px;font-size:1.05rem}
+  .box p{margin-bottom:8px;font-size:.95rem}
+  .konsep{background:#fdf3e7;border-color:var(--accent)}
+  .kasus{background:#eef6ff;border-color:#2563eb}
+  .refleksi{background:#f0fdf4;border-color:#16a34a}
+  .dalil{background:#fff8ec;border-color:#b71c1c}
+  .dalil .ar{font-size:1.45rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New','Amiri','Times New Roman',serif;line-height:2.2;margin:10px 0;color:var(--primary-dark)}
+  .tips{background:#f5f3ff;border-color:#7c3aed}
+  .peringatan{background:#fdecea;border-color:#dc2626}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.9rem;background:#fff}
+  th{background:var(--primary);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #eee;vertical-align:top}
+  tr:nth-child(even) td{background:#fafafa}
+  .foot-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:30px;padding-top:18px;border-top:2px dashed #e5e7eb;font-weight:700;font-size:.9rem}
+  .uji{background:var(--dark);color:#fff;border-radius:18px;padding:40px;margin:40px auto;max-width:960px}
+  .uji h2{text-align:center;color:var(--accent);font-size:1.5rem;margin-bottom:6px}
+  .uji .uji-sub{text-align:center;color:#cbd5e1;font-size:.9rem;margin-bottom:24px}
+  .panel{background:#fff;color:var(--text);border-radius:12px;padding:22px;margin-bottom:18px}
+  .panel h3{color:var(--primary-dark);font-size:1.05rem;margin-bottom:12px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .field label{display:block;font-weight:700;font-size:.82rem;margin-bottom:4px;color:var(--dark)}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1.5px solid #d1d5db;border-radius:8px;font:inherit;font-size:.9rem}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--primary)}
+  .q{background:#fff;border:1.5px solid #e5e7eb;border-radius:10px;padding:16px 18px;margin-bottom:12px}
+  .q .qt{font-weight:700;margin-bottom:8px;font-size:.93rem}
+  .q label{display:block;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:.9rem}
+  .q label:hover{background:#fdf3e7}
+  .q input{margin-right:8px}
+  .q textarea{min-height:90px}
+  .warn{font-size:.8rem;color:#dc2626;font-weight:700;margin-bottom:10px}
+  #hasil{display:none;background:#fff;border-radius:12px;padding:24px;text-align:center;margin:18px 0}
+  #hasil .score{font-size:2.6rem;font-weight:800;color:var(--primary)}
+  #hasil .detail{color:var(--muted);font-size:.9rem}
+  #kirimStatus{font-weight:700;margin-top:10px;min-height:22px}
+  .uji-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+  footer{text-align:center;padding:30px 5%;color:var(--muted);font-size:.88rem}
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}section.bab,.uji{padding:24px 18px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">📘 E-BOOK <span>PKN</span></div>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+    <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <span class="tag">PERTEMUAN 4 • BAB 1 — KEBERAGAMAN</span>
+  <h1>Keberagaman Agama dan Kepercayaan</h1>
+  <p>Memahami enam agama resmi dan aliran kepercayaan di Indonesia, teori sosiologi agama, landasan konstitusional, dalil Al-Qur'an dan Hadits tentang toleransi, serta praktik kerukunan antarumat beragama.</p>
+</header>
+
+<div class="hero-btns">
+  <a class="btn btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+  <a class="btn btn-dark" href="5.html">Pertemuan 5 →</a>
+</div>
+
+<!-- ================= MATERI ================= -->
+<section class="bab" id="sub1">
+  <h2>Pendahuluan</h2>
+  <p>Indonesia adalah negara dengan <strong>populasi Muslim terbesar di dunia</strong> (sekitar 231 juta jiwa, 87% dari total penduduk), sekaligus rumah bagi jutaan pemeluk agama lain: Kristen Protestan, Katolik, Hindu, Buddha, Konghucu, serta penghayat aliran kepercayaan. Keberagaman ini bukan fenomena baru — ia telah mengakar sejak ribuan tahun, ketika agama Hindu-Buddha masuk melalui jalur perdagangan (abad ke-4 M), disusul Islam (abad ke-7 M), Kristen (abad ke-16 M), dan Konghucu yang dibawa perantau Tionghoa.</p>
+  <p>Agama di Indonesia bukan sekadar urusan privat — ia menjadi bagian dari identitas sosial, budaya, politik, dan bahkan hukum (misalnya hukum perkawinan, hari libur nasional, pendidikan agama di sekolah). Namun, keberagaman agama juga menjadi <strong>sumber kerentanan</strong> ketika dipolitisasi: konflik Poso (1998–2001), Ambon (1999–2002), dan kasus penistaan agama yang viral di media sosial menunjukkan betapa rapuhnya tenun kerukunan ketika intoleransi dibiarkan tumbuh.</p>
+  <p>Pertemuan ini mengajak kita memahami agama bukan sebagai "label pemisah", melainkan sebagai <strong>sistem nilai</strong> yang — ketika dipahami dengan benar — justru mengajarkan perdamaian, keadilan, dan kasih sayang. Kita akan mempelajari teori sosiologi agama, mengenal enam agama resmi dan aliran kepercayaan, mengkaji dalil Al-Qur'an dan Hadits tentang toleransi, serta merumuskan praktik kerukunan yang konkret.</p>
+
+  <div class="video-box">
+    <div class="play">▶️</div>
+    <h4>Video: Kerukunan Antarumat Beragama di Indonesia</h4>
+    <p>Saksikan dokumenter singkat tentang contoh nyata kerukunan antarumat beragama: masjid dan gereja yang berdampingan, perayaan hari besar keagamaan lintas iman, dan dialog antaragama.</p>
+    <p style="opacity:.6">Sumber: Youtube / Kanal Pendidikan</p>
+  </div>
+
+  <div class="box konsep">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Agama:</strong> Sistem kepercayaan, ritual, dan nilai moral yang mengatur hubungan manusia dengan Tuhan, sesama, dan alam semesta.</p>
+    <p><strong>Aliran Kepercayaan:</strong> Sistem kepercayaan lokal/indigenous yang tidak termasuk dalam enam agama resmi, tetapi diakui negara sebagai bagian dari warisan budaya (misalnya: Sunda Wiwitan, Kaharingan, Marapu, Parmalim).</p>
+    <p><strong>Toleransi Beragama:</strong> Sikap saling menghormati dan menghargai perbedaan keyakinan tanpa memaksakan kehendak atau merendahkan agama lain.</p>
+    <p><strong>Kerukunan Umat Beragama:</strong> Kondisi harmonis antarumat beragama yang ditandai dengan saling pengertian, kerja sama, dan penghormatan hak masing-masing.</p>
+    <p><strong>Radikalisme Agama:</strong> Pemahaman dan tindakan ekstrem yang mengatasnamakan agama untuk membenarkan kekerasan, intoleransi, atau pemaksaan kehendak.</p>
+  </div>
+
+  <div class="box kasus">
+    <h4>📖 Studi Kasus 1: "Masjid dan Gereja yang Berdampingan"</h4>
+    <p>Di desa Katapang, Bandung, terdapat masjid dan gereja yang hanya berjarak 50 meter. Setiap Jumat, jamaah masjid parkir di halaman gereja. Setiap Minggu, jamaah gereja parkir di halaman masjid. Ketika salah satu tempat ibadah renovasi, umat lain membantu pengumpulan dana dan tenaga. Tradisi ini sudah berlangsung lebih dari 30 tahun tanpa insiden berarti.</p>
+    <p><strong>Pembelajaran:</strong> Kerukunan bukan konsep abstrak — ia adalah <em>praktik sehari-hari</em> yang dibangun melalui interaksi, saling membantu, dan penghormatan ruang ibadah masing-masing. Kunci kerukunan: <strong>tidak perlu sepakat dalam teologi, tetapi sepakat dalam kemanusiaan</strong>.</p>
+  </div>
+
+  <div class="box refleksi">
+    <h4>💭 Refleksi untuk Peserta Didik Indonesia</h4>
+    <p>Coba ingat: apakah kamu memiliki teman yang berbeda agama? Apakah kamu pernah menghadiri perayaan hari besar agama mereka (misalnya: Natal, Nyepi, Waisak, Imlek)? Jika belum, itu tanda bahwa pendidikan kita belum cukup membuka jendela keberagaman. Pertemuan ini adalah undangan untuk menjadi <em>jembatan kerukunan</em>, bukan <em>tembok pemisah</em>.</p>
+  </div>
+
+  <h2>1.1 Landasan Teoretis: Sosiologi Agama</h2>
+
+  <h3>1.1.1 Definisi Agama Menurut Para Ahli</h3>
+  <p>Agama adalah konsep multidimensi yang didefinisikan berbeda oleh para ahli sosiologi, antropologi, dan teolog:</p>
+  <table>
+    <tr><th>Ahli</th><th>Definisi</th><th>Fokus</th></tr>
+    <tr><td>Émile Durkheim (1912)</td><td>"Agama adalah sistem kepercayaan dan praktik yang bersatu relatif terhadap hal-hal yang sakral, yaitu hal-hal yang terpisah dan dilarang — kepercayaan dan praktik yang bersatu dalam satu komunitas moral yang disebut Gereja."</td><td>Fungsi sosial &amp; kohesi komunitas</td></tr>
+    <tr><td>Max Weber (1922)</td><td>"Agama adalah sistem makna yang memberikan jawaban atas pertanyaan-pertanyaan终极 (ultimate questions) tentang penderitaan, kematian, dan keadilan."</td><td>Makna eksistensial &amp; etika</td></tr>
+    <tr><td>Karl Marx (1843)</td><td>"Agama adalah opium bagi rakyat" — ia memberikan penghiburan ilusif terhadap penderitaan nyata, sehingga menghambat perubahan sosial.</td><td>Kritik sosial &amp; fungsi ideologis</td></tr>
+    <tr><td>Clifford Geertz (1973)</td><td>"Agama adalah sistem simbol yang bertindak untuk menetapkan suasana hati dan motivasi yang kuat, dengan merumuskan konsep tatanan umum keberadaan."</td><td>Simbol &amp; makna budaya</td></tr>
+    <tr><td>Mukti Ali (1980)</td><td>"Agama adalah kepercayaan kepada adanya Tuhan Yang Maha Esa dan hukum-hukum yang diwahyukan-Nya kepada utusan-Nya untuk kebahagiaan hidup manusia di dunia dan akhirat."</td><td>Teologi Islam &amp; hukum wahyu</td></tr>
+  </table>
+  <p><strong>Contoh konkret:</strong> Sholat lima waktu dalam Islam bukan sekadar ritual — ia adalah <em>simbol</em> (Geertz) yang memperkuat <em>kohesi komunitas</em> (Durkheim), memberikan <em>makna hidup</em> (Weber), dan bagi sebagian kritikus dapat menjadi <em>penghiburan pasif</em> (Marx). Memahami agama memerlukan perspektif multidimensi.</p>
+
+  <h3>1.1.2 Teori Fungsi Agama (Durkheim &amp; Parsons)</h3>
+  <p>Émile Durkheim dan Talcott Parsons melihat agama dari perspektif <strong>fungsionalisme</strong> — agama memiliki fungsi positif bagi masyarakat:</p>
+  <ul>
+    <li><strong>Fungsi integratif:</strong> Agama mempersatukan komunitas melalui ritual bersama (sholat Jumat, Misa Minggu, Puasa Ramadan)</li>
+    <li><strong>Fungsi regulatif:</strong> Agama memberikan norma moral (Dasa Sila, Sepuluh Perintah Allah, Lima Rukun Islam)</li>
+    <li><strong>Fungsi psikologis:</strong> Agama memberikan ketenangan batin, harapan, dan makna dalam menghadapi penderitaan</li>
+    <li><strong>Fungsi kontrol sosial:</strong> Agama mencegah perilaku menyimpang melalui konsep dosa, karma, dan pahala</li>
+  </ul>
+
+  <h3>1.1.3 Teori Konflik Agama (Marx &amp; Freud)</h3>
+  <p>Karl Marx dan Sigmund Freud melihat agama dari perspektif <strong>kritis</strong>:</p>
+  <ul>
+    <li><strong>Marx:</strong> Agama adalah alat kelas penguasa untuk melanggengkan ketidakadilan ("agama adalah opium rakyat"). Agama menjanjikan kebahagiaan di akhirat sehingga rakyat pasrah terhadap penindasan di dunia.</li>
+    <li><strong>Freud:</strong> Agama adalah "neurosis universal" — proyeksi ketakutan manusia terhadap alam dan kematian ke dalam figur Tuhan yang melindungi.</li>
+  </ul>
+  <p><strong>Catatan kritis:</strong> Teori konflik tidak sepenuhnya salah — sejarah penuh dengan contoh agama yang disalahgunakan untuk membenarkan perang, diskriminasi, dan penindasan. Namun, reduksi agama semata-mata sebagai "alat kontrol" mengabaikan dimensi spiritual dan transformatif yang dialami miliaran manusia.</p>
+
+  <h3>1.1.4 Perspektif Islam: Agama sebagai Rahmat dan Jalan Kebenaran</h3>
+  <p>Islam memandang agama bukan sebagai monopoli kebenaran, melainkan sebagai <strong>rahmat</strong> (kasih sayang) dan <strong>hidayah</strong> (petunjuk). Berikut dalil-dalil yang menjadi landasan:</p>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 1 — QS. Al-Baqarah (2): 256 — Tidak Ada Paksaan dalam Agama</h4>
+    <p class="ar">لَا إِكْرَاهَ فِي الدِّينِ ۖ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ</p>
+    <p>"<strong>Tidak ada paksaan dalam agama</strong>. Sesungguhnya telah jelas jalan yang benar daripada jalan yang sesat..."</p>
+    <p><strong>Implikasi:</strong> Ayat ini adalah <em>magna carta</em> kebebasan beragama dalam Islam. Keimanan harus lahir dari kesadaran, bukan paksaan. Memaksa orang beragama adalah pelanggaran terhadap fitrah dan akal sehat.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 2 — QS. Al-Kafirun (109): 6 — Prinsip Toleransi Teologis</h4>
+    <p class="ar">لَكُمْ دِينُكُمْ وَلِيَ دِينِ</p>
+    <p>"<strong>Untukmu agamamu, dan untukku agamaku</strong>."</p>
+    <p><strong>Implikasi:</strong> Ayat ini bukan berarti relativisme (semua agama sama), melainkan <strong>prinsip koeksistensi damai</strong>: kita tidak perlu sepakat dalam teologi, tetapi kita sepakat untuk saling menghormati hak beragama. Ini adalah fondasi <em>pluralisme agama</em> dalam Islam.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 3 — QS. Yunus (10): 99 — Tugas Nabi Hanya Menyampaikan</h4>
+    <p class="ar">وَلَوْ شَاءَ رَبُّكَ لَآمَنَ مَن فِي الْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ النَّاسَ حَتَّىٰ يَكُونُوا مُؤْمِنِينَ</p>
+    <p>"Dan sekiranya Tuhanmu menghendaki, tentulah beriman semua orang yang di muka bumi seluruhnya. <strong>Maka apakah kamu (hendak) memaksa manusia supaya mereka menjadi orang-orang yang beriman?</strong>"</p>
+    <p><strong>Implikasi:</strong> Bahkan Nabi Muhammad SAW — utusan Allah — tidak diberi tugas untuk memaksa orang beriman. Tugas beliau hanya <em>menyampaikan</em> (tabligh). Hasil akhir adalah hak prerogatif Allah. Ini adalah prinsip <strong>kebebasan berkeyakinan</strong> yang radikal.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 4 — QS. Al-Hajj (22): 40 — Perlindungan Tempat Ibadah Lintas Agama</h4>
+    <p class="ar">وَلَوْلَا دَفْعُ اللَّهِ النَّاسَ بَعْضَهُم بِبَعْضٍ لَّهُدِّمَتْ صَوَامِعُ وَبِيَعٌ وَصَلَوَاتٌ وَمَسَاجِدُ يُذْكَرُ فِيهَا اسْمُ اللَّهِ كَثِيرًا</p>
+    <p>"...Sekiranya Allah tidak menolak (keganasan) sebagian manusia dengan sebagian yang lain, tentulah telah <strong>dirubuhkan biara-biara Nasrani, gereja-gereja, rumah-rumah ibadah orang Yahudi, dan masjid-masjid</strong>, yang di dalamnya banyak disebut nama Allah..."</p>
+    <p><strong>Implikasi:</strong> Ayat ini secara eksplisit menyebutkan <em>empat tempat ibadah</em> (biara Nasrani, gereja, sinagoga Yahudi, masjid) sebagai tempat yang harus dilindungi. Ini adalah <strong>landasan teologis perlindungan lintas agama</strong> — bukan hanya masjid, tetapi juga gereja dan kuil.</p>
+  </div>
+
+  <div class="box dalil">
+    <h4>🕌 Dalil 5 — Hadits: Piagam Madinah dan Perlindungan Non-Muslim</h4>
+    <p class="ar">مَنْ ظَلَمَ مُعَاهِدًا أَوِ انْتَقَصَهُ حَقَّهُ أَوْ كَلَّفَهُ فَوْقَ طَاقَتِهِ أَوْ أَخَذَ مِنْهُ شَيْئًا بِغَيْرِ طِيبِ نَفْسٍ فَأَنَا حَجِيجُهُ يَوْمَ الْقِيَامَةِ</p>
+    <p>"Barang siapa yang menzalimi <strong>orang yang terikat perjanjian (mu'ahad/non-Muslim)</strong>, atau mengurangi haknya, atau membebaninya di luar kemampuannya, atau mengambil sesuatu darinya tanpa kerelaan, maka <strong>aku menjadi lawannya di hari kiamat</strong>." (HR. Abu Dawud no. 3052 — shahih)</p>
+    <p><strong>Implikasi:</strong> Nabi Muhammad SAW sendiri menjadi "advokat" non-Muslim yang dizalimi. Ini adalah prinsip <strong>perlindungan hak minoritas</strong> yang sangat maju untuk zamannya. Piagam Madinah (622 M) juga mengakui kebebasan beragama bagi Yahudi dan Nasrani di bawah pemerintahan Islam.</p>
+  </div>
+
+  <h2>1.2 Peta Agama dan Kepercayaan di Indonesia</h2>
+  <p>Indonesia mengakui <strong>enam agama resmi</strong> dan <strong>aliran kepercayaan</strong> sebagai bagian dari warisan budaya. Berikut peta keberagaman agama di Indonesia:</p>
+  <table>
+    <tr><th>No.</th><th>Agama/Kepercayaan</th><th>Jumlah Pemeluk (2020)</th><th>%</th><th>Kitab Suci</th><th>Tempat Ibadah</th><th>Hari Besar</th></tr>
+    <tr><td>1</td><td>Islam</td><td>231.069.932</td><td>86.7%</td><td>Al-Qur'an</td><td>Masjid, Musholla</td><td>Idul Fitri, Idul Adha, Maulid Nabi</td></tr>
+    <tr><td>2</td><td>Kristen Protestan</td><td>20.196.697</td><td>7.6%</td><td>Alkitab</td><td>Gereja</td><td>Natal, Paskah, Kenaikan Isa Almasih</td></tr>
+    <tr><td>3</td><td>Katolik</td><td>8.314.049</td><td>3.1%</td><td>Alkitab + Tradisi</td><td>Gereja/Katedral</td><td>Natal, Paskah, Hari Raya Maria</td></tr>
+    <tr><td>4</td><td>Hindu</td><td>4.061.211</td><td>1.7%</td><td>Weda, Upanishad, Bhagavad Gita</td><td>Pura</td><td>Nyepi, Galungan, Kuningan, Saraswati</td></tr>
+    <tr><td>5</td><td>Buddha</td><td>1.703.254</td><td>0.7%</td><td>Tipitaka (Tripitaka)</td><td>Vihara, Cetiya</td><td>Waisak, Asadha, Kathina</td></tr>
+    <tr><td>6</td><td>Konghucu</td><td>173.162</td><td>0.05%</td><td>Sishu Wujing (Empat Buku Lima Klasik)</td><td>Kelenteng/Litang</td><td>Imlek, Cap Go Meh, Hari Lahir Kongzi</td></tr>
+    <tr><td>7</td><td>Aliran Kepercayaan</td><td>~100.000+</td><td>&lt;0.1%</td><td>Tradisi lisan &amp; kitab lokal</td><td>Pasraman, Balai Adat</td><td>Bervariasi sesuai tradisi</td></tr>
+  </table>
+  <p><strong>Catatan penting:</strong> Data di atas berdasarkan Sensus BPS 2020. Jumlah pemeluk <strong>aliran kepercayaan</strong> sulit diestimasi karena banyak yang tidak tercatat resmi. Beberapa aliran kepercayaan yang diakui: <em>Sunda Wiwitan</em> (Jawa Barat), <em>Kaharingan</em> (Kalimantan Tengah), <em>Marapu</em> (Sumba), <em>Parmalim</em> (Sumatera Utara), <em>Tonaas</em> (Minahasa), <em>Wetu Telu</em> (Lombok).</p>
+
+  <h3>1.2.1 Sejarah Pengakuan Agama di Indonesia</h3>
+  <table>
+    <tr><th>Tahun</th><th>Peristiwa</th><th>Substansi</th></tr>
+    <tr><td>1945</td><td>Piagam Jakarta &amp; UUD 1945</td><td>Sila pertama: "Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya" → diubah menjadi "Ketuhanan Yang Maha Esa" untuk inklusivitas</td></tr>
+    <tr><td>1965</td><td>UU No. 1/PNPS/1965</td><td>Pengakuan 5 agama: Islam, Kristen, Katolik, Hindu, Buddha. Konghucu dan aliran kepercayaan tidak diakui</td></tr>
+    <tr><td>1998</td><td>Reformasi &amp; Inpres No. 6/2000</td><td>Konghucu diakui kembali sebagai agama resmi</td></tr>
+    <tr><td>2006</td><td>UU No. 23/2006 (Administrasi Kependudukan)</td><td>Kolom agama di KTP boleh diisi "Penghayat Kepercayaan" (implementasi lambat)</td></tr>
+    <tr><td>2017</td><td>Putusan MK No. 97/PUU-XIV/2016</td><td>Aliran kepercayaan diakui setara agama dalam administrasi kependudukan</td></tr>
+  </table>
+  <p><strong>Pembelajaran:</strong> Sejarah pengakuan agama di Indonesia adalah <em>proses negosiasi</em> antara negara, mayoritas, dan minoritas. Setiap perubahan mencerminkan perjuangan panjang untuk inklusivitas — tetapi juga resistensi dari kelompok konservatif.</p>
+
+  <div class="box kasus">
+    <h4>📖 Studi Kasus 2: "KTP dengan Agama 'Penghayat Kepercayaan'"</h4>
+    <p>Pada 2017, Mahkamah Konstitusi mengabulkan gugatan <em>Aliran Kepercayaan</em> (Sunda Wiwitan, Kaharingan, Marapu, dll.) untuk mencantumkan agama mereka di KTP. Sebelumnya, mereka terpaksa memilih salah satu dari enam agama resmi — sebuah bentuk <em>pemaksaan identitas</em> yang melanggar hak konstitusional.</p>
+    <p>Namun, implementasi di lapangan masih menghadapi tantangan: banyak dinas kependudukan yang belum siap, dan stigma sosial terhadap "agama non-resmi" masih kuat.</p>
+    <p><strong>Pembelajaran:</strong> Pengakuan hukum adalah <em>langkah pertama</em>, tetapi perubahan sikap masyarakat memerlukan <strong>pendidikan, dialog, dan keteladanan</strong>. Setiap warga negara berhak atas identitas keagamaannya — tanpa harus "masuk kotak" yang disediakan negara.</p>
+  </div>
+
+  <h2>1.3 Bentuk-Bentuk Sikap Terhadap Keberagaman Agama</h2>
+  <p>Sikap manusia terhadap keberagaman agama berada pada spektrum — dari yang paling positif hingga paling negatif:</p>
+  <table>
+    <tr><th>Sikap</th><th>Pengertian</th><th>Contoh</th><th>Dampak</th></tr>
+    <tr><td><strong>Pluralisme Agama</strong></td><td>Mengakui dan menghargai perbedaan agama sebagai kekayaan, tanpa harus menyamakan semua agama</td><td>Dialog antaragama, kerja sama sosial lintas iman, perayaan hari besar bersama</td><td>Kerukunan, kohesi sosial, perdamaian</td></tr>
+    <tr><td><strong>Inklusivisme</strong></td><td>Meyakini agama sendiri paling benar, tetapi mengakui bahwa agama lain juga memiliki sebagian kebenaran</td><td>"Semua agama mengajarkan kebaikan, tetapi Islam adalah yang paling sempurna"</td><td>Toleransi terbatas, dialog terbuka</td></tr>
+    <tr><td><strong>Eksklusivisme</strong></td><td>Meyakini hanya agama sendiri yang benar, agama lain salah dan sesat</td><td>"Hanya agama saya yang masuk surga, agama lain neraka"</td><td>Intoleransi, potensi konflik</td></tr>
+    <tr><td><strong>Sinkretisme</strong></td><td>Mencampuradukkan unsur-unsur dari berbagai agama menjadi sistem kepercayaan baru</td><td>Kejawen (Islam + Hindu + animisme), Aliran Sesat yang mencampur ajaran</td><td>Kebingungan identitas, penolakan dari arus utama</td></tr>
+    <tr><td><strong>Ateisme/Agnostisisme</strong></td><td>Tidak percaya adanya Tuhan (ateis) atau tidak yakin (agnostik)</td><td>Komunisme (ateis negara), filsafat eksistensialis (agnostik)</td><td>Dilarang di Indonesia (Pancasila Sila 1), potensi konflik dengan masyarakat religius</td></tr>
+    <tr><td><strong>Radikalisme Agama</strong></td><td>Pemahaman ekstrem yang mengatasnamakan agama untuk membenarkan kekerasan dan intoleransi</td><td>Terorisme, penutupan paksa rumah ibadah, fatwa sesat terhadap kelompok minoritas</td><td>Konflik, teror, pelanggaran HAM</td></tr>
+  </table>
+
+  <div class="box peringatan">
+    <h4>⚠️ Miskonsepsi yang Sering Terjadi</h4>
+    <ul>
+      <li><strong>"Toleransi = menyamakan semua agama."</strong> — Salah. Toleransi adalah <em>menghormati hak orang lain untuk berbeda</em>, bukan menyamakan teologi. Anda bisa tetap yakin agama sendiri paling benar, tetapi tetap menghormati pemeluk agama lain.</li>
+      <li><strong>"Kebebasan beragama = bebas melakukan apa saja atas nama agama."</strong> — Salah. Kebebasan beragama dibatasi oleh hak orang lain dan ketertiban umum. Misalnya: tidak boleh memaksa orang beribadah, tidak boleh menista agama lain.</li>
+      <li><strong>"Aliran kepercayaan = agama sesat."</strong> — Salah. Aliran kepercayaan adalah <em>warisan budaya</em> yang diakui negara. Yang "sesat" adalah ajaran yang bertentangan dengan hukum dan HAM (misalnya: pengorbanan manusia, eksploitasi anak).</li>
+      <li><strong>"Radikalisme = Islam."</strong> — Salah. Radikalisme ada di semua agama. Sejarah penuh dengan contoh kekerasan atas nama Kristen (Perang Salib), Hindu (konflik Gujarat), Buddha (Myanmar), Yahudi (ekspansi Zionis). Radikalisme adalah <em>penyakit interpretasi</em>, bukan penyakit agama tertentu.</li>
+    </ul>
+  </div>
+
+  <h2>1.4 Landasan Hukum Kebebasan Beragama</h2>
+  <p>Kebebasan beragama di Indonesia dilindungi oleh kerangka hukum yang kuat:</p>
+  <table>
+    <tr><th>Peraturan</th><th>Pasal/Poin Penting</th><th>Substansi</th></tr>
+    <tr><td>UUD NRI 1945 Pasal 28E ayat (1)</td><td>"Setiap orang bebas memeluk agama dan beribadat menurut agamanya..."</td><td>Kebebasan memeluk agama dan beribadat</td></tr>
+    <tr><td>UUD NRI 1945 Pasal 28E ayat (2)</td><td>"Setiap orang berhak atas kebebasan meyakini kepercayaan, menyatakan pikiran dan sikap, sesuai dengan hati nuraninya."</td><td>Kebebasan berkeyakinan dan berekspresi</td></tr>
+    <tr><td>UUD NRI 1945 Pasal 29 ayat (2)</td><td>"Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu."</td><td>Jaminan negara atas kebebasan beragama</td></tr>
+    <tr><td>UU No. 39/1999 (HAM)</td><td>Pasal 22: "Setiap orang bebas memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu."</td><td>Kebebasan beragama sebagai HAM</td></tr>
+    <tr><td>UU No. 1/PNPS/1965</td><td>Pencegahan penyalahgunaan dan/atau penodaan agama</td><td>Pidana bagi penistaan agama (6 pasal)</td></tr>
+    <tr><td>UU No. 16/2006</td><td>Sistem Penyuluhan Pertanian, Perikanan, dan Kehutanan</td><td>(Tidak relevan langsung, tetapi ada UU lain tentang kerukunan)</td></tr>
+    <tr><td>Perpres No. 7/2021</td><td>Rencana Aksi Nasional HAM 2021–2025</td><td>Penguatan perlindungan minoritas agama dan kepercayaan</td></tr>
+    <tr><td>Deklarasi Universal HAM (1948) Pasal 18</td><td>"Setiap orang berhak atas kebebasan berpikir, berkeyakinan, dan beragama."</td><td>Kebebasan beragama sebagai HAM universal</td></tr>
+  </table>
+  <p><strong>Catatan kritis:</strong> Meskipun regulasi sudah kuat, implementasi di lapangan masih menghadapi tantangan. Kasus <em>penutupan paksa rumah ibadah</em> (misalnya: Gereja HKBP Filadelfia di Bekasi, 2008–2010), <em>fatwa sesat terhadap kelompok minoritas</em> (Ahmadiyah, Syiah), dan <em>diskriminasi dalam administrasi kependudukan</em> (aliran kepercayaan) menunjukkan bahwa <strong>hukum saja tidak cukup — diperlukan perubahan sikap dan pendidikan multikultural sejak dini</strong>.</p>
+
+  <h2>1.5 Praktik Nyata: Menjadi Warga Negara yang Merayakan Keberagaman Agama</h2>
+
+  <h3>Di Keluarga</h3>
+  <ul>
+    <li>Orang tua mengajarkan anak untuk <strong>menghormati semua agama</strong> — bukan dengan menyamakan teologi, tetapi dengan menghormati hak pemeluknya.</li>
+    <li>Mengajak anak mengunjungi tempat ibadah berbagai agama (masjid, gereja, pura, vihara, kelenteng) untuk memahami keragaman.</li>
+    <li>Merayakan hari besar keagamaan lintas iman: mengucapkan "Selamat Natal" kepada tetangga Kristen, "Selamat Idul Fitri" kepada tetangga Muslim, "Selamat Nyepi" kepada tetangga Hindu.</li>
+    <li>Menceritakan kisah toleransi dari sejarah: <em>Piagam Madinah</em>, <em>Sumpah Pemuda</em>, <em>Pancasila</em>, <em>FKUB (Forum Kerukunan Umat Beragama)</em>.</li>
+  </ul>
+
+  <h3>Di Sekolah</h3>
+  <ul>
+    <li>Mengadakan <em>Dialog Antaragama</em> atau <em>Pekan Kerukunan</em> di mana siswa dari berbagai agama berbagi tentang ajaran, ritual, dan nilai agamanya.</li>
+    <li>Mengajarkan <em>pendidikan agama yang inklusif</em> — bukan hanya agama sendiri, tetapi juga mengenal agama lain secara objektif.</li>
+    <li>Membentuk <em>FKUB Sekolah</em> (Forum Kerukunan Umat Beragama) yang terdiri dari perwakilan semua agama untuk menyelesaikan konflik dan merencanakan kegiatan bersama.</li>
+    <li>Zero tolerance terhadap <em>bullying berbasis agama</em>, ejekan terhadap ritual, atau pemaksaan ikut kegiatan agama tertentu.</li>
+    <li>Mengundang narasumber dari berbagai agama untuk berbagi tentang nilai-nilai universal (kejujuran, kasih sayang, keadilan) yang diajarkan agama masing-masing.</li>
+  </ul>
+
+  <h3>Di Masyarakat &amp; Digital</h3>
+  <ul>
+    <li>Mengikuti atau mendukung kegiatan <em>FKUB (Forum Kerukunan Umat Beragama)</em> di tingkat daerah.</li>
+    <li>Tidak menyebarkan konten yang <em>menista agama lain</em>, <em>hoaks tentang kelompok minoritas</em>, atau <em>fatwa sesat</em> di media sosial.</li>
+    <li>Mendukung kebijakan <em>kerukunan umat beragama</em> dan mengawasi implementasinya.</li>
+    <li>Meneladani tokoh toleransi: <em>Abdurrahman Wahid (Gus Dur)</em> (presiden yang mencabut larangan Konghucu), <em>Nurcholish Madjid (Cak Nur)</em> (cendekiawan Muslim yang mendorong pluralisme), <em>Albertus Magnus</em> (tokoh Kristen yang menghormati Islam), <em>Tjokroaminoto</em> (pendiri SI yang inklusif).</li>
+    <li>Melaporkan kasus <em>intoleransi</em> atau <em>penistaan agama</em> ke pihak berwajib atau organisasi HAM.</li>
+  </ul>
+
+  <div class="box tips">
+    <h4>💡 Tips Praktis untuk Peserta Didik</h4>
+    <ul>
+      <li>Pelajari minimal <strong>satu ajaran universal</strong> dari agama selain agamamu — misalnya: <em>Golden Rule</em> ("Perlakukan orang lain sebagaimana kamu ingin diperlakukan") yang ada di semua agama.</li>
+      <li>Baca satu buku atau tonton satu film tentang agama yang belum kamu kenal setiap tahun.</li>
+      <li>Jangan tertawa ketika teman beribadah sesuai agamanya — ibadah adalah <em>hak konstitusional</em>, bukan bahan lelucon.</li>
+      <li>Kunjungi minimal satu <em>tempat ibadah agama lain</em> setiap tahun (dengan izin dan penghormatan).</li>
+      <li>Latih <em>inklusivisme sehat</em>: yakin agama sendiri benar, tetapi terbuka untuk belajar dari agama lain.</li>
+      <li>Simpan nomor hotline <em>FKUB</em> atau <em>Komnas HAM</em> untuk melaporkan kasus intoleransi.</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>Keberagaman agama dan kepercayaan di Indonesia adalah <strong>realitas historis, sosiologis, dan teologis</strong> yang tidak bisa diingkari. Enam agama resmi dan aliran kepercayaan adalah warisan peradaban yang tak ternilai. Teori sosiologi (Durkheim, Weber, Marx, Geertz) membantu kita memahami agama dari berbagai perspektif; Al-Qur'an (QS. Al-Baqarah: 256, Al-Kafirun: 6, Yunus: 99, Al-Hajj: 40) dan Hadits (Piagam Madinah, perlindungan non-Muslim) menegaskan bahwa toleransi adalah <em>ajaran inti Islam</em>; sementara UUD 1945 (Pasal 28E, 29) dan UU HAM menjamin kebebasan beragama sebagai hak konstitusional.</p>
+  <p>Tantangan terbesar bukan pada perbedaan itu sendiri, melainkan pada <strong>eksklusivisme, radikalisme, dan politisasi agama</strong> yang dapat merobek tenun kebangsaan. Solusinya: pendidikan multikultural, penegakan hukum, dialog antaragama, dan yang paling penting — <strong>sikap pribadi setiap warga negara untuk merayakan, bukan sekadar mentoleransi, perbedaan</strong>.</p>
+  <p>Sebagai generasi penerus, tugas kita adalah memastikan bahwa <em>Bhinneka Tunggal Ika</em> bukan sekadar slogan di lambang negara, melainkan <strong>napas kehidupan sehari-hari</strong> — di kelas, di tempat ibadah, di media sosial, dan di bilik suara. <strong>Kerukunan adalah pilihan — dan kita memilih untuk merajutnya, bukan merobeknya</strong>.</p>
+
+  <h2>📚 Daftar Pustaka</h2>
+  <ul>
+    <li>Al-Qur'anul Karim: QS. Al-Baqarah (2): 256; QS. Al-Kafirun (109): 6; QS. Yunus (10): 99; QS. Al-Hajj (22): 40.</li>
+    <li>Abu Dawud, Sulaiman bin al-Asy'ats. <em>Sunan Abi Dawud</em>, hadis no. 3052.</li>
+    <li>Durkheim, É. (1912). <em>The Elementary Forms of Religious Life</em>. Paris: Alcan.</li>
+    <li>Geertz, C. (1973). <em>The Interpretation of Cultures</em>. New York: Basic Books.</li>
+    <li>Marx, K. (1843). <em>Contribution to the Critique of Hegel's Philosophy of Right</em>. Paris.</li>
+    <li>Mukti Ali. (1980). <em>Beberapa Persoalan Agama Dewasa Ini</em>. Yogyakarta: Rajawali.</li>
+    <li>Parsons, T. (1951). <em>The Social System</em>. New York: Free Press.</li>
+    <li>Republik Indonesia. UUD NRI 1945 Pasal 28E, 29; UU No. 39/1999 (HAM); UU No. 1/PNPS/1965; Putusan MK No. 97/PUU-XIV/2016.</li>
+    <li>Weber, M. (1922). <em>Economy and Society</em>. Berlin: Mohr.</li>
+    <li>Freud, S. (1927). <em>The Future of an Illusion</em>. Vienna: Internationaler Psychoanalytischer Verlag.</li>
+    <li>BPS. (2020). <em>Hasil Sensus Penduduk 2020: Agama dan Kepercayaan</em>. Jakarta: Badan Pusat Statistik.</li>
+    <li>AKMAL. (2026). <em>E-book PKN: Keberagaman, Lingkungan, dan Gotong Royong</em>. ABI Center Press.</li>
+  </ul>
+
+  <div class="foot-nav">
+    <a href="index.html">← Kembali ke Daftar Bab</a> |
+    <a href="3.html">Pertemuan 3: Keberagaman Budaya</a> |
+    <a href="#sub1">↑ Ke Atas</a> |
+    <a href="5.html">Pertemuan 5: Keberagaman Ras & Antargolongan →</a>
+  </div>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="uji" id="ujian">
+  <h2>📋 Uji Formatif Pertemuan 4</h2>
+  <p class="uji-sub">Keberagaman Agama dan Kepercayaan • Bagian A: PG (10 soal × 10) • Bagian B: Essay (5 soal × 20) • Materi: konsep agama, teori sosiologi, 6 agama resmi & aliran kepercayaan, dalil, landasan hukum, dan praktik kerukunan</p>
+  <p class="uji-sub" style="color:#fca5a5">⚠️ Lengkapi semua data dan jawaban sebelum mengirim! Jawaban terkirim sebagai email terformat ke penulis.</p>
+
+  <form id="formUji" novalidate>
+    <!-- DATA PESERTA -->
+    <div class="panel">
+      <h3>📋 Data Peserta</h3>
+      <div class="grid2">
+        <div class="field"><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap Anda"></div>
+        <div class="field"><label>* NIS / NIM</label><input type="text" id="dNim" placeholder="Nomor induk sekolah/mahasiswa"></div>
+        <div class="field"><label>* Kelas / Asrama</label><input type="text" id="dKelas" placeholder="Contoh: X-2 / Asrama Putri"></div>
+        <div class="field"><label>* Asal Sekolah / Instansi</label><input type="text" id="dAsal" placeholder="Nama sekolah / kampus / lembaga"></div>
+        <div class="field"><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+        <div class="field"><label>Semester</label>
+          <select id="dSem"><option value="">Pilih Semester</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAGIAN A -->
+    <div class="panel">
+      <h3>📋 Bagian A — Pilihan Ganda</h3>
+      <div id="pgContainer"></div>
+    </div>
+
+    <!-- BAGIAN B -->
+    <div class="panel">
+      <h3>✍️ Bagian B — Essay</h3>
+      <div class="warn">⚠️ Isi semua 5 soal essay dengan jawaban Anda sendiri!</div>
+      <div id="essayContainer"></div>
+    </div>
+
+    <!-- HASIL -->
+    <div id="hasil">
+      <div class="score" id="skorPG">0</div>
+      <div class="detail" id="detailSkor">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai oleh guru</div>
+      <div id="kirimStatus"></div>
+    </div>
+
+    <!-- TOMBOL -->
+    <div class="uji-btns">
+      <button type="button" class="btn btn-gold" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" onclick="unduhPDF('lengkap')">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-green" onclick="unduhPDF('skor')">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-outline" style="border-color:#fff;color:#fff;background:transparent" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+      <button type="button" class="btn btn-gray" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+    <p style="text-align:center;font-size:.78rem;color:#94a3b8;margin-top:14px">Pengiriman memakai formSubmit.co. Pada pengiriman pertama, buka email <b>sulaimanakmal360@gmail.com</b> dan klik tautan aktivasi dari formSubmit agar semua respon masuk otomatis.</p>
+  </form>
+</section>
+
+<footer>
+  © 2026 AKMAL — ABI Center | 📧 <a href="mailto:sulaimanakmal360@gmail.com">sulaimanakmal360@gmail.com</a><br>
+  <a href="index.html">Beranda</a> • <a href="3.html">Pertemuan 3</a> • <a href="5.html">Pertemuan 5</a> • <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a>
+</footer>
+
+<script>
+/* ================= DATA SOAL ================= */
+const SOAL_PG = [
+ {q:"Menurut Émile Durkheim, agama berfungsi sebagai...",
+  o:["Opium bagi rakyat","Sistem simbol yang memberikan makna","Sistem kepercayaan dan praktik yang mempersatukan komunitas moral","Proyeksi ketakutan manusia"], a:2},
+ {q:"QS. Al-Baqarah (2): 256 menyatakan bahwa...",
+  o:["Agama harus dipaksakan","Tidak ada paksaan dalam agama","Hanya satu agama yang benar","Semua agama sama"], a:1},
+ {q:"Ayat 'Lakum dinukum waliyadin' (Untukmu agamamu, dan untukku agamaku) terdapat dalam QS...",
+  o:["Al-Baqarah","Al-Kafirun","Yunus","Al-Hajj"], a:1},
+ {q:"Agama keenam yang diakui Indonesia pada tahun 2000 melalui Inpres No. 6/2000 adalah...",
+  o:["Hindu","Buddha","Konghucu","Aliran Kepercayaan"], a:2},
+ {q:"Putusan Mahkamah Konstitusi No. 97/PUU-XIV/2016 mengakui hak... untuk dicantumkan di KTP.",
+  o:["Ateis","Aliran Kepercayaan","Agama minoritas","Agama asing"], a:1},
+ {q:"QS. Al-Hajj (22): 40 secara eksplisit menyebutkan perlindungan terhadap...",
+  o:["Hanya masjid","Masjid dan gereja","Biara Nasrani, gereja, sinagoga Yahudi, dan masjid","Semua bangunan"], a:2},
+ {q:"Sikap yang meyakini agama sendiri paling benar, tetapi mengakui agama lain memiliki sebagian kebenaran disebut...",
+  o:["Pluralisme","Inklusivisme","Eksklusivisme","Sinkretisme"], a:1},
+ {q:"Piagam Madinah (622 M) diakui sebagai contoh awal...",
+  o:["Perang salib","Perlindungan kebebasan beragama lintas iman","Pemaksaan agama","Sinkretisme"], a:1},
+ {q:"Undang-undang yang mengatur pencegahan penyalahgunaan dan penodaan agama di Indonesia adalah...",
+  o:["UU No. 39/1999","UU No. 1/PNPS/1965","UU No. 16/2006","UU No. 23/2006"], a:1},
+ {q:"Contoh praktik kerukunan antarumat beragama di tingkat sekolah adalah...",
+  o:["Hanya mengajarkan agama mayoritas","Mengadakan dialog antaragama dan perayaan hari besar bersama","Melarang siswa minoritas beribadah","Menghapus pelajaran agama"], a:1}
+];
+const SOAL_ESSAY = [
+ "Jelaskan perbedaan pandangan Durkheim, Weber, Marx, dan Geertz tentang agama! Berikan satu contoh konkret masing-masing dalam konteks Indonesia!",
+ "Analisislah QS. Al-Baqarah (2): 256 dan QS. Al-Kafirun (109): 6! Bagaimana kedua ayat tersebut menjadi landasan teologis bagi toleransi dan kebebasan beragama dalam Islam?",
+ "Uraikan sejarah pengakuan enam agama resmi dan aliran kepercayaan di Indonesia! Mengapa proses ini penting bagi inklusivitas bangsa?",
+ "Bandingkan pluralisme, inklusivisme, eksklusivisme, dan sinkretisme! Berikan satu contoh nyata masing-masing dalam kehidupan masyarakat Indonesia!",
+ "Rancang tiga program konkret yang dapat dilakukan di sekolah Anda untuk memperkuat kerukunan antarumat beragama! Jelaskan mengapa program tersebut efektif dan bagaimana cara mengukurnya!"
+];
+const EMAIL = "sulaimanakmal360@gmail.com";
+let skorPG = 0, sudahKirim = false;
+
+/* ================= RENDER SOAL ================= */
+const pgC = document.getElementById("pgContainer");
+SOAL_PG.forEach((s,i)=>{
+  let html = `<div class="q"><div class="qt">${i+1}. ${s.q}</div>`;
+  ["a","b","c","d"].forEach((L,j)=>{
+    html += `<label><input type="radio" name="pg${i}" value="${j}"> ${L}. ${s.o[j]}</label>`;
+  });
+  html += `</div>`;
+  pgC.insertAdjacentHTML("beforeend", html);
+});
+const esC = document.getElementById("essayContainer");
+SOAL_ESSAY.forEach((q,i)=>{
+  esC.insertAdjacentHTML("beforeend",
+   `<div class="q"><div class="qt">${i+1}. ${q}</div><textarea id="es${i}" placeholder="Tulis jawaban Anda di sini..."></textarea></div>`);
+});
+
+/* ================= VALIDASI & SKOR ================= */
+function getData(){
+  return {
+    nama: v("dNama"), nim: v("dNim"), kelas: v("dKelas"),
+    asal: v("dAsal"), tanggal: v("dTanggal"), sem: v("dSem")
+  };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+function hitungSkor(){
+  skorPG = 0;
+  SOAL_PG.forEach((s,i)=>{
+    const r = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(r && +r.value === s.a) skorPG += 10;
+  });
+  return skorPG;
+}
+function validasi(){
+  const d = getData();
+  if(!d.nama || !d.nim || !d.kelas || !d.asal){ alert("⚠️ Lengkapi Data Peserta (Nama, NIS/NIM, Kelas, Asal Sekolah) terlebih dahulu!"); return false; }
+  for(let i=0;i<10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)){ alert(`⚠️ Soal PG nomor ${i+1} belum dijawab!`); return false; } }
+  for(let i=0;i<5;i++){ if(v("es"+i).length < 5){ alert(`⚠️ Essay nomor ${i+1} belum dijawab!`); return false; } }
+  return true;
+}
+function tampilkanHasil(){
+  hitungSkor();
+  document.getElementById("skorPG").textContent = skorPG;
+  document.getElementById("detailSkor").textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): menunggu penilaian guru | Predikat: ${skorPG>=80?"SANGAT BAIK":skorPG>=70?"BAIK":skorPG>=60?"CUKUP":"PERLU REMEDIAL"}`;
+  document.getElementById("hasil").style.display = "block";
+  document.getElementById("hasil").scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+/* ================= KIRIM EMAIL (formSubmit.co) ================= */
+function payloadEmail(tipe){
+  const d = getData();
+  let pgJawab = "";
+  SOAL_PG.forEach((s,i)=>{
+    const r = document.querySelector(`input[name="pg${i}"]:checked`);
+    const huruf = ["a","b","c","d"][+r.value];
+    pgJawab += `${i+1}. ${huruf} (${s.o[+r.value]}) | Benar: ${["a","b","c","d"][s.a]} ${r.value==s.a?"✔":"✘"}\n`;
+  });
+  const obj = {
+    _subject: tipe==="dosen" ? `📊 Skor Uji Formatif Pertemuan 4 (PKN) — ${d.nama}` : `✉️ Jawaban Uji Formatif Pertemuan 4 — E-book PKN — ${d.nama}`,
+    _template: "table", _captcha: "false",
+    "Nama": d.nama, "NIS/NIM": d.nim, "Kelas/Asrama": d.kelas, "Asal Sekolah/Instansi": d.asal,
+    "Tanggal Ujian": d.tanggal || "-", "Semester": d.sem || "-",
+    "Nilai PG (100)": skorPG,
+    "Jawaban PG": pgJawab,
+    "Essay 1": v("es0"), "Essay 2": v("es1"), "Essay 3": v("es2"), "Essay 4": v("es3"), "Essay 5": v("es4"),
+    "Sumber": "E-book PKN — Pertemuan 4: Keberagaman Agama dan Kepercayaan (AKMAL, ABI Center)"
+  };
+  if(tipe==="dosen"){ delete obj["Jawaban PG"]; }
+  return obj;
+}
+async function kirimKeEmail(tipe){
+  const status = document.getElementById("kirimStatus");
+  status.textContent = "⏳ Mengirim...";
+  try{
+    const fd = new FormData();
+    const p = payloadEmail(tipe);
+    Object.entries(p).forEach(([k,val])=> fd.append(k,val));
+    const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:"POST",body:fd});
+    const json = await res.json();
+    if(json.success === "true" || json.success === true){
+      status.innerHTML = "✅ Jawaban berhasil dikirim ke email penulis (sulaimanakmal360@gmail.com).";
+      status.style.color = "#16a34a";
+    } else { throw new Error(); }
+  }catch(e){
+    status.innerHTML = "❌ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol kirim lagi. (Catatan: aktivasi awal formSubmit perlu dilakukan via email penulis.)";
+    status.style.color = "#dc2626";
+  }
+}
+function kirimJawaban(){
+  if(!validasi()) return;
+  tampilkanHasil();
+  sudahKirim = true;
+  kirimKeEmail("ujian");
+}
+function kirimEmailDosen(){
+  if(!sudahKirim){ alert("⚠️ Klik 'KIRIM JAWABAN & LIHAT HASIL' terlebih dahulu!"); return; }
+  kirimKeEmail("dosen");
+}
+
+/* ================= PDF ================= */
+function unduhPDF(mode){
+  if(!validasi()){ return; }
+  tampilkanHasil();
+  const d = getData();
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({unit:"mm",format:"a4"});
+  let y = 15;
+  const W = 190, M = 10;
+  function line(txt, size=10, style="normal", gap=5){
+    doc.setFont("helvetica", style); doc.setFontSize(size);
+    const rows = doc.splitTextToSize(txt, W);
+    rows.forEach(r=>{ if(y>280){doc.addPage(); y=15;} doc.text(r, M, y); y+=size*0.45; });
+    y += gap;
+  }
+  line("UJI FORMATIF — E-BOOK PKN",14,"bold",1);
+  line("Pertemuan 4: Keberagaman Agama dan Kepercayaan — AKMAL (ABI Center)",10,"italic",6);
+  line(`Nama: ${d.nama}   |   NIS/NIM: ${d.nim}   |   Kelas/Asrama: ${d.kelas}`,10,"normal",1);
+  line(`Asal: ${d.asal}   |   Tanggal: ${d.tanggal||"-"}   |   Semester: ${d.sem||"-"}`,10,"normal",4);
+  line(`NILAI BAGIAN A (PG): ${skorPG} / 100`,12,"bold",2);
+  line("BAGIAN B (Essay): menunggu penilaian guru.",10,"italic",6);
+  if(mode==="lengkap"){
+    line("JAWABAN PILIHAN GANDA",11,"bold",2);
+    SOAL_PG.forEach((s,i)=>{
+      const r = document.querySelector(`input[name="pg${i}"]:checked`);
+      const huruf = ["a","b","c","d"][+r.value];
+      line(`${i+1}. Jawaban: ${huruf}. ${s.o[+r.value]}  [Kunci: ${["a","b","c","d"][s.a]}] ${r.value==s.a?"(BENAR)":"(SALAH)"}`,9,"normal",1);
+    });
+    y+=4; line("JAWABAN ESSAY",11,"bold",2);
+    SOAL_ESSAY.forEach((q,i)=>{
+      line(`${i+1}. ${q}`,9,"bold",1);
+      line(`Jawaban: ${v("es"+i)}`,9,"normal",3);
+    });
+    doc.save(`Uji-Formatif-Pertemuan4-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+  } else {
+    line("REKAP SKOR",11,"bold",2);
+    line(`Skor PG: ${skorPG}/100 | Predikat: ${skorPG>=80?"SANGAT BAIK":skorPG>=70?"BAIK":skorPG>=60?"CUKUP":"PERLU REMEDIAL"}`,10,"normal",2);
+    doc.save(`Skor-Pertemuan4-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+  }
+}
+
+/* ================= RESET ================= */
+function mulaiUlang(){
+  if(!confirm("Mulai ulang ujian? Semua jawaban dan skor akan dihapus.")) return;
+  document.querySelectorAll('input[type="radio"]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ["dNama","dNim","dKelas","dAsal","dTanggal","dSem"].forEach(id=>document.getElementById(id).value="");
+  skorPG = 0; sudahKirim = false;
+  document.getElementById("hasil").style.display = "none";
+  document.getElementById("kirimStatus").textContent = "";
+  window.scrollTo({top:document.getElementById("ujian").offsetTop-70,behavior:"smooth"});
+}
+</script>
+</body>
+</html>
